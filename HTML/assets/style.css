@@ -46,7 +46,9 @@ h1, h2 { letter-spacing: -.03em; line-height: 1.1 !important; text-wrap: balance
 .btn-link { --bs-btn-padding-x: .75rem; }
 .btn-lg { --bs-btn-padding-y: 1rem; }
 .card { --bs-card-bg: var(--bs-secondary-bg); --bs-card-border-radius: var(--bs-border-radius-xl); }
-.navbar { --bs-navbar-nav-link-padding-x: .75rem; --bs-navbar-brand-font-size: 1.375rem; --bs-navbar-color: var(--bs-body-color); min-height: 4.5rem; }
+.navbar { --bs-navbar-nav-link-padding-x: .75rem; --bs-navbar-color: var(--bs-body-color); min-height: 4.5rem; }
+.brand-logo { height: 2.5rem; width: auto; }
+.footer-logo { width: 18.6875rem; max-width: 100%; height: auto; }
 .skip { z-index: 1040; }
 
 /* ---------- sections and backgrounds ---------- */
@@ -88,7 +90,8 @@ h1, h2 { letter-spacing: -.03em; line-height: 1.1 !important; text-wrap: balance
 @media (max-width: 575.98px) {
   html { scroll-padding-top: 3.75rem; }
   body { padding-top: 3.75rem; }
-  .navbar { --bs-navbar-brand-font-size: clamp(1rem, 5.5vw, 1.375rem); min-height: 3.75rem; }
+  .navbar { min-height: 3.75rem; }
+  .brand-logo { height: 2.25rem; }
   .tag { --bs-badge-font-size: .5625rem; }
   #contact { padding-bottom: 6rem; }
   .mock-report { scale: .6; }
