@@ -1,210 +1,46 @@
 <!doctype html>
-<html lang="en" data-type="software" data-radius="soft" data-ground="sand" data-buttons="arrow" data-motion>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="arrow" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Todd's Test Prep: custom software, AI and LMS for public agencies</title>
-<meta name="description" content="Small business that builds custom applications, AI workflow automation and training portals, and leases its own white-label LMS. SAM active, CAGE 21KF0.">
+<title>Todd's Test Prep: software, AI and eLearning for education and business</title>
+<meta name="description" content="Custom software, AI automation, LMS and eLearning built by Todd's Test Prep. 25 years of work, 5,000+ learners on one platform and a U.S. patent application.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Todd's Test Prep: custom software, AI and LMS for public agencies">
-<meta property="og:description" content="Custom applications, AI workflow automation and a leasable white-label LMS, with direct leadership access.">
+<meta property="og:title" content="Todd's Test Prep: software, AI and eLearning for education and business">
+<meta property="og:description" content="Custom software, AI automation, LMS and eLearning, from a team with 25 years of work behind it.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#f7f9f8">
-<!-- <link rel="canonical" href="https://[the client's domain]/"> : the client's domain is still to come -->
+<meta name="theme-color" content="#0f1f3d">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
-<style>
-:root {
-  --p-bg: #f7f9f8; --p-surface: #ebf0ee; --p-ink: #06525c; --p-muted: #2f737d;
-  --p-accent: #06525c; --p-accent-ink: #f7f9f8; --p-action: #06525c; --p-action-ink: #f7f9f8;
-  --p-inv-bg: #06525c; --p-inv-surface: #205d66; --p-inv-ink: #f7f9f8; --p-inv-muted: #c1d0d2;
-  --p-inv-accent: #f7f9f8; --p-inv-accent-ink: #06525c; --p-inv-action: #f7f9f8; --p-inv-action-ink: #06525c;
-  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
-  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 400;
-  --display-tracking: -0.035em;
-  --display-tracking-xl: -0.042em;
-  --ly-scale: 0.98;
-}
-</style>
-<link rel="stylesheet" href="assets/ui/base.css">
-<link rel="stylesheet" href="assets/ui/window/fragment.css">
-<link rel="stylesheet" href="assets/ui/doc/fragment.css">
-<link rel="stylesheet" href="assets/ui/checklist/fragment.css">
-<link rel="stylesheet" href="assets/ui/stat/fragment.css">
-<link rel="stylesheet" href="assets/ui/notify/fragment.css">
-<link rel="stylesheet" href="assets/ui/chat/fragment.css">
-<link rel="stylesheet" href="assets/layout/demo.css">
-<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<link rel="stylesheet" href="assets/style.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="assets/backgrounds/backgrounds.js"></script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
-<style>
-  /* the kit's tabular figures widen this face's punctuation in running mock text; numbers keep their own columns */
-  .ui { font-feature-settings: "cv11" 1; }
-  /* the drawn windows (hero, chapters): kit demo styles, weights held to 400 and 500 */
-  .d-main__head h4, .d-card h5 { font-weight: 500; }
-  .d-row b, .d-note__line b { font-weight: 500; }
-  /* hero collage: the small result card over the window's lower left */
-  .hero__art > .ly-piece--note { left: var(--s-6); bottom: var(--s-6); width: 300px; z-index: 2; }
-  .d-note__line { display: flex; align-items: center; gap: 10px; padding: 7px 0; font-size: 13px; color: #3d4247; border-top: 1px solid rgb(0 0 0 / .06); }
-  .d-note__line:first-of-type { border-top: 0; }
-  .d-note__line i { width: 18px; height: 18px; border-radius: 50%; flex: none; display: grid; place-items: center; background: #e3f0ef; color: #06525c; font-style: normal; font-size: 13px; font-weight: 500; }
-  .d-note__line i.warn { background: #fdf0dc; color: #8a5300; }
-  .d-note__line b { color: #16181a; }
-  .hero__proof { font-size: var(--t-small); color: var(--muted); font-variant-numeric: tabular-nums; }
-  .ly-piece--main .d-row { grid-template-columns: 36px minmax(0, 1fr) 56px 96px; }
-  .ly-piece--main .d-main { padding-right: var(--ly-cut-room); }
-  .d-thumb { display: grid; place-items: center; font: 500 13px/1 var(--font-text); color: #06525c; }
-  @media (max-width: 639px) { .ly-piece--main .d-row { grid-template-columns: 36px minmax(0, 1fr) 96px; } .ly-piece--main .d-row .num { display: none; } }
-  @media (max-width: 1023px) { .hero__art > .ly-piece--note { left: var(--s-4); bottom: var(--s-4); width: 270px; } }
-
-  /* app-frame: the LMS window across the wrap (sections-library.md, app-frame) */
-  .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
-  .app > .app__pane { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
-  .app > .app__pane + .app__pane { border-left: 1px solid var(--u-line); }
-  .app > .app__pane > .ui-panel { width: 100%; border: 0; border-radius: 0; box-shadow: none; }
-  .app > .app__pane::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; background: linear-gradient(transparent, var(--u-bg)); pointer-events: none; }
-  /* the open lesson fills its pane; its note stands in the right margin beside the page, never on its text */
-  .app .ui-doc { width: 100%; padding: 24px 256px 0 28px; }
-  .app .ui-doc__note { right: 28px; top: 24px; width: 204px; }
-  /* card and running text in the ink: the teal's softer mixes fall under 7:1 on this ground */
-  .card { --c-text: var(--ink); }
-  /* hero window from 640 to 1279: the side list goes so the chips keep clear of the frame's cut */
-  @media (max-width: 1279px) { .hero__art .d-side { display: none; } .hero__art .d-win__body { grid-template-columns: minmax(0, 1fr); } }
-  @media (min-width: 1024px) and (max-width: 1279px) { .app.ui { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); } }
-  @media (max-width: 1023px) {
-    .app.ui { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
-    .app > .app__pane--list { max-height: 252px; }
-    .app > .app__pane--list::after { display: none; }
-    .app .ui-win__side { display: none; }
-    .app .ui-win__body { grid-template-columns: minmax(0, 1fr); }
-    .app > .app__pane + .app__pane { border-left: 0; border-top: 1px solid var(--u-line); }
-  }
-  @media (max-width: 639px) {
-    .app.ui { grid-template-rows: minmax(0, 1fr); }
-    .app > .app__pane--list { display: none; }
-    .app > .app__pane + .app__pane { border-top: 0; }
-    .app .ui-doc { padding: 16px 16px 0; }
-    .app .ui-doc__note { position: relative; right: auto; top: auto !important; width: auto; margin-top: 12px; order: -1; }
-  }
-
-  /* the four kinds of work: one panel height for the group */
-  #services .panel { --p-h: 300px; }
-  @media (max-width: 639px) { #services .panel { --p-h: 168px; } }
-
-  /* the chapters' drawn screens on the lit ground */
-  /* the chapters: each step a full LMS window on the lit ground, cut by the frame's right and bottom (as in the hero) */
-  #method .mo-pc__visual.mo-pc__visual--lit { display: block; padding: var(--s-8) 0 0 var(--s-8); border-radius: var(--r-lg); overflow: hidden;
-    background: radial-gradient(70% 60% at 18% 12%, color-mix(in oklab, var(--ground-surface) 80%, white), transparent 70%),
-                radial-gradient(60% 50% at 90% 100%, color-mix(in oklab, var(--ground-bg) 80%, var(--ground-accent)), transparent 70%), var(--ground-bg); }
-  #method .mo-pc__visual .d-win { width: calc(100% - var(--s-8)); min-height: calc(100% + 28px); box-shadow: 0 0 0 1px rgb(0 0 0 / .06), 0 24px 60px -30px rgb(0 0 0 / .45); }
-  #method .d-win__body { min-height: 0; grid-template-columns: 148px minmax(0, 1fr); }
-  #method .d-main { padding-right: 48px; }
-  #method .d-row { grid-template-columns: 36px minmax(0, 1fr) 24px 84px; }
-  /* live: top-aligned on the page's 120px line like every section, the frame inside the screen */
-  main #method[data-moment].is-live > .mo-pc__grid { align-content: start; padding-top: var(--padt); }
-  main #method[data-moment].is-live .mo-pc__visuals { aspect-ratio: auto; height: calc(100svh - var(--padt) - var(--padb)); max-height: 620px; border-radius: var(--r-lg); overflow: hidden; }
-  main #method[data-moment].is-live .mo-pc__visual.mo-pc__visual--lit { aspect-ratio: auto; height: 100%; }
-  /* at rest (tablet, short screens): each step's window in a short frame beside its text */
-  main #method[data-moment]:not(.is-live) .mo-pc__visual.mo-pc__visual--lit { aspect-ratio: auto; height: min(30svh, 260px); padding: var(--s-6) 0 0 var(--s-6); }
-  @media (max-width: 1279px) { #method .d-side { display: none; } #method .d-win__body { grid-template-columns: minmax(0, 1fr); } #method .d-row .num { display: none; } #method .d-row { grid-template-columns: 36px minmax(0, 1fr) 84px; } }
-  .d-kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 16px; margin-top: 10px; font-size: 13px; color: #3d4247; }
-  .d-kv dt { color: #6b7076; } .d-kv dd { margin: 0; color: #16181a; font-weight: 500; }
-  .d-score { display: grid; gap: 4px; margin-top: 12px; font-size: 13px; color: #3d4247; }
-  .d-score > span { display: flex; justify-content: space-between; }
-  .d-score .d-bar { margin-top: 0; }
-  .d-bar--low > i { background: #b3661a; }
-  .d-bar > i { background: #06525c; }
-  @media (max-width: 639px) { main > #method[data-moment]:not(.is-live) { min-height: calc(2 * 100lvh); } }
-  @media (max-width: 639px) { main #method[data-moment] .mo-pc__visual.mo-pc__visual--lit, main #method[data-moment]:not(.is-live) .mo-pc__visual.mo-pc__visual--lit { height: 168px; padding: var(--s-4) 0 0 var(--s-4); } #method .mo-pc__visual .d-win { width: calc(100% - var(--s-4)); } #method .d-main { padding-right: 32px; } #method .d-row .num { display: none; } #method .d-row { grid-template-columns: 36px minmax(0, 1fr) 84px; } }
-
-  /* past performance rows */
-  #work .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); line-height: 1.5; }
-  #work .rows__value { font-variant-numeric: tabular-nums; white-space: nowrap; }
-  @media (max-width: 639px) { #work .rows__value { white-space: normal; text-align: right; } #work .rows__name small { display: none; } .hero__art .d-win__body { min-height: 0; } .hero__art .d-row:nth-of-type(n+3), .hero__art .d-tabs, .hero__art .d-main__head { display: none; } }
-
-  /* contract details */
-  #contracting .panel { --p-h: 600px; }
-  .ids { display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-7); margin: var(--s-6) 0 var(--s-7); }
-  .ids dt { font-size: var(--t-label); color: var(--muted); font-weight: 500; }
-  .ids dd { margin: var(--s-1) 0 0; font: 400 18px/1.3 var(--font-mono); letter-spacing: 0; }
-  #contracting .rows__value { font-family: var(--font-mono); }
-  @media (max-width: 1023px) { #contracting .panel { --p-h: 360px; } }
-  @media (max-width: 639px) { .ids { gap: var(--s-3) var(--s-6); } #contracting .panel { --p-h: 300px; } }
-  /* past performance: the Product Prep figures as its report card, on the lit ground */
-  #work .frame { align-self: stretch; display: flex; align-items: center; justify-content: center; padding: var(--s-7) var(--s-6); background: var(--ground-bg); border-radius: var(--r-lg); }
-  #work .frame .d-card { width: min(100%, 400px); box-shadow: 0 0 0 1px rgb(0 0 0 / .06), 0 18px 40px -22px rgb(0 0 0 / .4); }
-  .d-figs { display: grid; gap: 12px; margin-top: 12px; }
-  .d-figs > div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-top: 12px; border-top: 1px solid rgb(0 0 0 / .07); font-size: 13px; color: #3d4247; }
-  .d-figs b { font: 500 24px/1 var(--font-text); color: #16181a; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
-</style>
 </head>
-<body>
-<!-- type: software (site-kind software): custom software, AI workflow automation and a leasable LMS, sold to public agencies through tenders
-     deal: hero collage, nav nav-mega, close close-type, footer footer-columns, rhythm space, buttons arrow, mark stack,
-           palette teal-on-paper, pairing schibsted, radius soft, lit ground sand, grounds none
-     effect: grain-gradient in the hero's collage frame; card ground gradient-mesh on #services
-     moments: pinned-chapters in #method (the four steps of a learning path, each with its screen) -->
+<body class="page-home">
+<!-- type: software (site-kind software): custom software, AI automation, LMS and eLearning for schools, agencies and businesses
+     deal: hero split on the inverse ground, nav plain, close photo, footer dark, buttons arrow, mark stack,
+           palette navy and royal blue from the client's own mockup (start.mjs brand), pairing schibsted, radius soft
+     moments: letters-assemble in #promise
+     stand-in photographs (live search, Wikimedia Commons): f61682752 desk, f196893577 keyboard, f162717748 oak savanna,
+           f7975263 autumn campus, f95197986 mountain: replace with the client's own -->
 
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Todd's Test Prep</a>
     <nav class="nav__links" aria-label="Main">
-      <div class="nav__item">
-        <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <div class="nav__menu">
-          <div class="wrap grid">
-            <div class="menu-col span-3">
-              <p class="t-label">Build</p>
-              <a href="#svc-software">Custom software<span>Apps, cloud moves and UX work</span></a>
-              <a href="#svc-ai">AI automation<span>Requests sorted and routed</span></a>
-              <a href="#svc-finance">CRM and finance<span>Payment rules and databases</span></a>
-            </div>
-            <div class="menu-col span-3">
-              <p class="t-label">Train</p>
-              <a href="#lms">LMS lease<span>White-label, changed to fit</span></a>
-              <a href="#method">Learning paths<span>Built from each assessment</span></a>
-              <a href="#svc-reports">Dashboards<span>Progress for supervisors</span></a>
-            </div>
-            <a class="menu-card span-3 start-10" href="#method">
-              <div class="panel">
-                <div class="stage stage--fade-br"><div class="at-corner" style="--ax:24px;--ay:24px">
-                  <div class="ui ui-notify" data-ui="notify" data-ui-still>
-                    <ul class="ui-notify__list" data-notify-list>
-                      <li class="ui-note"><span class="ui-agent ui-note__av" aria-hidden="true"></span><span class="ui-note__text"><span class="ui-note__title">Learning path updated<time>now</time></span><span class="ui-note__body">3 lessons added for Module 4</span></span></li>
-                    </ul>
-                  </div>
-                </div></div>
-              </div>
-              <span class="t-card">Adaptive learning paths</span>
-              <span class="t-small muted">Each path built from a scored assessment</span>
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="nav__item"><a class="nav__link" href="#lms">LMS</a></div>
-      <div class="nav__item"><a class="nav__link" href="#work">Experience</a></div>
-      <div class="nav__item"><a class="nav__link" href="#contracting">Contracting</a></div>
+      <div class="nav__item"><a class="nav__link" href="#portfolio">Portfolio</a></div>
+      <div class="nav__item"><a class="nav__link" href="#capabilities">Capabilities</a></div>
+      <div class="nav__item"><a class="nav__link" href="#patent">About</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Government</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--primary" href="mailto:hello@toddstestprep.example?subject=Briefing%20request">Request a briefing<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <a class="btn btn--primary" href="mailto:hello@toddstestprep.example?subject=Project%20enquiry">Start a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -213,390 +49,164 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <section class="hero hero--split ground-inverse" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="hero__text span-5">
-        <h1 id="hero-h">Custom software, AI and LMS for public agencies</h1>
-        <p class="hero__lead">We build custom applications, AI workflow automation and training portals, and lease our own LMS under your brand. Leadership answers directly, within 24 hours.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="mailto:hello@toddstestprep.example?subject=Briefing%20request">Request a briefing<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#work">See past performance</a></div>
-        <p class="hero__proof">SAM registration active · UEI DHGZG1Z9CH55 · CAGE 21KF0</p>
+      <div class="hero__text span-6">
+        <p class="eyebrow">Software · Learning · AI</p>
+        <h1 id="hero-h">Software, AI and eLearning for education and business</h1>
+        <p class="hero__lead">We build custom applications, AI automation and learning platforms, and run them for the people who use them every day. Twenty-five years of it, under one founder.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#portfolio">See our work<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#patent">Read about us</a></div>
+        <dl class="hero__facts v2-stats">
+          <div><dt>Years of experience</dt><dd>25+</dd></div>
+          <div><dt>Active learners on one platform</dt><dd>5,000+</dd></div>
+          <div><dt>Payments run each week</dt><dd>$20M</dd></div>
+          <div><dt>U.S. patent application</dt><dd>1</dd></div>
+        </dl>
       </div>
-      <div class="hero__art span-6 start-7" data-fx="grain-gradient" data-fx-seed="41" data-fx-params='{"grainMotion":0}' role="img" aria-label="The LMS course list with a records compliance course and a finance onboarding path, and a learning path updated after an assessment">
-        <div class="ly-piece ly-piece--main d-win" aria-hidden="true">
-          <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>Course builder · Courses</span></div>
-          <div class="d-win__body">
-            <div class="d-side">
-              <span class="is-on"><i></i>Courses</span><span><i></i>Learners</span><span><i></i>Paths</span><span><i></i>Certificates</span><span><i></i>Reports</span>
-              <span class="d-side__label">Programs</span><span><i></i>Compliance</span><span><i></i>Onboarding</span>
-            </div>
-            <div class="d-main">
-              <div class="d-main__head"><h4>Courses</h4><span class="d-btn">New course</span></div>
-              <div class="d-tabs"><span class="is-on">All 38</span><span>In review 4</span><span>Published 31</span></div>
-              <div class="d-rows">
-                <div class="d-row"><span class="d-thumb" style="background:#d7e7e4"></span><div><b>Federal records compliance</b><small>12 lessons · final assessment</small></div><span class="num">412</span><span class="d-chip">Published</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#e9e0d2"></span><div><b>Finance officer onboarding</b><small>8 lessons · path by role</small></div><span class="num">186</span><span class="d-chip">Published</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#dfe6ef"></span><div><b>Grant reporting basics</b><small>6 lessons · quiz each lesson</small></div><span class="num">0</span><span class="d-chip d-chip--low">In review</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#d7e7e4"></span><div><b>Supervisor certification</b><small>14 lessons · certificate</small></div><span class="num">97</span><span class="d-chip">Published</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#efe3dd"></span><div><b>Data privacy refresher</b><small>5 lessons · video first</small></div><span class="num">0</span><span class="d-chip d-chip--out">Draft</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#e9e0d2"></span><div><b>Purchase card rules</b><small>4 lessons · final assessment</small></div><span class="num">233</span><span class="d-chip">Published</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="ly-piece ly-piece--note d-card" aria-hidden="true" data-ly-steps="700">
-          <div class="d-card__row"><h5>Path for finance officers</h5><span class="d-chip" data-step data-step-at="4">Updated</span></div>
-          <div class="d-note__line" data-step><i class="warn">!</i><span>Gap found in <b>reconciliations</b></span></div>
-          <div class="d-note__line" data-step><i>✓</i><span>Assessment scored, <b>78 of 100</b></span></div>
-          <div class="d-note__line" data-step><i>✓</i><span><b>3 lessons</b> added to the path</span></div>
+      <div class="hero__media span-6 start-7">
+        <picture><source media="(max-width: 639px)" srcset="assets/img/photo-f61682752-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f61682752.webp" srcset="assets/img/photo-f61682752-500.webp 500w, assets/img/photo-f61682752-960.webp 960w, assets/img/photo-f61682752-1280.webp 1280w, assets/img/photo-f61682752.webp 1920w" sizes="(max-width: 1023px) 100vw, 1100px" width="1920" height="1272" alt="A laptop, keyboard and coffee mug on a wooden desk" style="--ly-pos: 30% 50%" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="stand-in"></picture>
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live">Product Prep</span><span>By 2020</span></div>
+          <div class="ly-float__title">3,548 certifications issued</div>
         </div>
       </div>
     </div></div>
   </section>
 
-  <section class="section" id="lms" style="--h: 1" aria-labelledby="lms-h">
+  <section class="section" id="patent" style="--h: 1" aria-labelledby="patent-h">
     <div class="wrap">
       <div class="grid grid--top">
-        <h2 class="span-5" id="lms-h">Our LMS, leased under your agency's name</h2>
-        <div class="span-6 start-7 stack-4">
-          <p>Lease it as it stands, white-label it or have us change it. Courses sit on the left; the course builder checks each lesson and asks for a source where one is missing.</p>
-          <p><a class="link" href="#method">See how learning paths work</a></p>
-        </div>
-      </div>
-      <div class="ui app fill" role="img" aria-label="The LMS course builder: a list of agency courses beside a records lesson, with a note asking for the retention schedule as a source" data-ui-pause-host>
-        <div class="app__pane app__pane--list">
-          <div class="ui ui-panel ui-win" data-ui="window" data-open="Draft" data-work="Checking" data-done="Ready">
-            <div class="ui-win__bar">
-              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="ui-win__crumb">Courses <i>/</i> <b>Drafts</b></span>
-              <span class="ui-spacer"></span>
-              <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Search</span><span class="ui-kbd">/</span></span>
-            </div>
-            <div class="ui-win__body">
-              <nav class="ui-win__side" aria-hidden="true">
-                <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9h3l1 1.5h3l1-1.5h3"/><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg>Drafts<em>7</em></span>
-                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="6" r="2.5"/><path d="M3.5 13.5c.6-2.3 2.4-3.5 4.5-3.5s3.9 1.2 4.5 3.5"/></svg>Mine<em>3</em></span>
-                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Review<em>4</em></span>
-                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Live</span>
-                <span class="ui-win__label">Programs</span>
-                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Compliance</span>
-                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Onboarding</span>
-              </nav>
-              <div class="ui-win__main">
-                <div class="ui-win__cols" aria-hidden="true"><span>Owner</span><span>Lesson</span><span>Status</span><span>Edited</span></div>
-                <ul class="ui-win__rows">
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">RO</span><span class="ui-win__who">Records office</span><span class="ui-win__sub">Keeping and disposing of records</span><span class="ui-win__st" data-st>Draft</span><span class="ui-win__age">2m</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">FN</span><span class="ui-win__who">Finance</span><span class="ui-win__sub">Monthly reconciliations</span><span class="ui-win__st" data-st>Draft</span><span class="ui-win__age">9m</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">HR</span><span class="ui-win__who">Human resources</span><span class="ui-win__sub">First week for new staff</span><span class="ui-win__st is-you" data-st>Needs you</span><span class="ui-win__age">14m</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">PR</span><span class="ui-win__who">Procurement</span><span class="ui-win__sub">Purchase card limits</span><span class="ui-win__st is-done" data-st>Ready</span><span class="ui-win__age">22m</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">IT</span><span class="ui-win__who">IT security</span><span class="ui-win__sub">Spotting a phishing email</span><span class="ui-win__st is-done" data-st>Ready</span><span class="ui-win__age">1h</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">GR</span><span class="ui-win__who">Grants</span><span class="ui-win__sub">Quarterly progress reports</span><span class="ui-win__st" data-st>Draft</span><span class="ui-win__age">2h</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">SV</span><span class="ui-win__who">Supervisors</span><span class="ui-win__sub">Signing off a certificate</span><span class="ui-win__st is-done" data-st>Ready</span><span class="ui-win__age">3h</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">FL</span><span class="ui-win__who">Facilities</span><span class="ui-win__sub">Fire drill duties</span><span class="ui-win__st is-done" data-st>Ready</span><span class="ui-win__age">5h</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">LG</span><span class="ui-win__who">Legal</span><span class="ui-win__sub">Public records requests</span><span class="ui-win__st" data-st>Draft</span><span class="ui-win__age">1d</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">CS</span><span class="ui-win__who">Customer service</span><span class="ui-win__sub">Handling a complaint</span><span class="ui-win__st is-done" data-st>Ready</span><span class="ui-win__age">2d</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="app__pane app__pane--open" data-ui-loop>
-          <div class="ui ui-doc" data-ui="doc">
-            <article class="ui-doc__page">
-              <div class="ui-doc__label">Records compliance · Lesson 3, draft 2</div>
-              <div class="ui-doc__title">3. Keeping and disposing of records</div>
-              <div class="ui-doc__text">Every office keeps a records schedule. It says how long each kind of file is held and who may destroy it.</div>
-              <div class="ui-doc__text">Before you delete a file, find its series on the schedule and <mark class="ui-doc__mark is-on">check the retention period</mark> that applies to it.</div>
-              <div class="ui-doc__text">Files tied to an open audit, a records request or a legal hold are kept until the hold is lifted, <mark class="ui-doc__mark" data-kind="Quiz" data-msg="Add a question on legal holds to the lesson quiz." data-where="Lesson 3 quiz, 4 questions">whatever the schedule says</mark>.</div>
-              <div class="ui-doc__text">Paper and digital copies follow the same rules. A scan does not replace the original unless the schedule allows it.</div>
-              <div class="ui-doc__text">When a file reaches the end of its period, log the series, the dates covered and the method used to destroy it.</div>
-              <div class="ui-doc__text">Ask your records officer when a file fits no series. Do not guess a period.</div>
-              <div class="ui-doc__text">The quiz at the end of this lesson has four questions. You need three right answers to move on to lesson 4.</div>
-            </article>
-            <aside class="ui-doc__note ui-panel is-on" aria-live="polite">
-              <div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Source</span></div>
-              <div class="ui-doc__msg" data-doc-msg>Link your agency's retention schedule here for learners.</div>
-              <div class="ui-doc__where" data-doc-where>Course builder check, lesson 3</div>
-            </aside>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section g2" id="services" aria-labelledby="services-h">
-    <div class="wrap">
-      <div class="group">
-        <div class="section-head">
-          <h2 id="services-h">Four kinds of work we take on. <span class="muted">Support is set per contract.</span></h2>
-        </div>
-        <div class="grid">
-          <article class="card card--row card--open span-6" id="svc-ai">
-            <h3>AI triage for service requests</h3>
-            <p>A request comes in, AI sorts it and drafts the next step, and a person approves before anything is sent.</p>
-            <div class="panel" data-fx="gradient-mesh" data-fx-seed="8" data-fx-params='{"drift":0}' data-fx-palette='{"bg":"#c6d3df","surface":"#d6e0e9","ink":"#25303a","accent":"#3f6a92"}'>
-              <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:400px;--ax:max(24px, 50% - 200px);--ay:48px;--ay-sm:16px">
-                <div class="ui ui-panel ui-chat" data-ui="chat">
-                  <div class="ui-head"><span class="ui-agent" aria-hidden="true"></span><div class="ui-title">Benefits desk</div><span class="ui-chat__online">AI triage</span><span class="ui-spacer"></span></div>
-                  <div class="ui-chat__body">
-                    <div class="ui-chat__day">Today, 9:41</div>
-                    <div class="ui-msg ui-msg--me" data-chat-q><span class="ui-msg__text">My renewal form came back. What do I need to fix?</span></div>
-                    <div class="ui-msg ui-msg--bot" data-chat-a>
-                      <span class="ui-agent ui-msg__av" aria-hidden="true"></span>
-                      <span class="ui-msg__col">
-                        <span class="ui-chat__typing" aria-hidden="true"><i></i><i></i><i></i></span>
-                        <span class="ui-chat__answer">The form is missing <b>proof of address</b>. A reply is drafted for the benefits team to approve.</span>
-                        <span class="ui-chat__srcs"><span class="ui-chat__src"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M4 2.5h5l3 3v8H4z"/><path d="M9 2.5v3h3"/></svg>Renewal checklist</span></span>
-                      </span>
-                    </div>
-                  </div>
-                  <div class="ui-chat__input"><span class="ui-chat__ph">Write a message</span><span class="ui-chat__send" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-                </div>
-              </div></div>
-            </div>
-          </article>
-          <article class="card card--row card--open span-6" id="svc-software">
-            <h3>Custom applications and cloud moves</h3>
-            <p>Line-of-business apps, cloud moves and UX rework, from the database design through long-term support.</p>
-            <div class="panel" data-fx="gradient-mesh" data-fx-seed="12" data-fx-params='{"drift":0}' data-fx-palette='{"bg":"#d9ccb7","surface":"#e9e0d2","ink":"#2a2622","accent":"#a8794a"}'>
-              <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:400px;--ax:max(24px, 50% - 200px);--ay:calc(100% - 180px);--ay-sm:calc(100% - 160px)" data-ui-loop>
-                <div class="ui ui-panel ui-checks" data-ui="checklist">
-                  <div class="ui-checks__head">
-                    <div class="ui-title">Cloud move, phase 2</div>
-                    <span class="ui-spacer"></span>
-                    <div class="ui-meta" data-checks-count>2 of 5</div>
-                  </div>
-                  <div class="ui-checks__bar"><i data-checks-bar style="--k:0.4"></i></div>
-                  <ul class="ui-checks__list">
-                    <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Move the case database</span></li>
-                    <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Rebuild the intake form</span></li>
-                    <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Load test with 2,000 users</span></li>
-                    <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Accessibility review</span></li>
-                    <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Hand over the runbook</span></li>
-                  </ul>
-                </div>
-              </div></div>
-            </div>
-          </article>
-        </div>
-      </div>
-      <div class="grid">
-        <article class="card card--row card--open span-6" id="svc-reports">
-          <h3>LMS dashboards for supervisors</h3>
-          <p>Dashboards for completions, certifications and overdue training, by office or by person.</p>
-          <div class="panel" data-fx="gradient-mesh" data-fx-seed="27" data-fx-params='{"drift":0}' data-fx-palette='{"bg":"#cdd6c6","surface":"#dce3d6","ink":"#262d24","accent":"#6c8e63"}'>
-            <div class="stage stage--fade-b"><div class="at-rise fit to-edge" style="--fit-max:400px;--ax:max(24px, 50% - 200px);--ay:48px;--ay-sm:24px">
-              <div class="ui ui-panel ui-stat" data-ui="stat" data-from="81" data-to="88" data-suffix="%" data-ui-opts='{"fill":true}'>
-                <div class="ui-stat__head">
-                  <div class="ui-stat__top">
-                    <span class="ui-stat__label">Staff certified on time</span>
-                    <span class="ui-stat__range">This quarter<svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.5 3.5 3.5 3.5-3.5"/></svg></span>
-                  </div>
-                  <div class="ui-stat__line">
-                    <span class="ui-stat__num" data-stat-num>88%</span>
-                    <span class="ui-chip ui-chip--plain ui-stat__delta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 9.5v-7M3 5.5l3-3 3 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>7 pts</span>
-                    <span class="ui-stat__sub">vs. last quarter</span>
-                  </div>
-                </div>
-                <div class="ui-stat__chart">
-                  <svg class="ui-stat__svg" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
-                    <path class="ui-stat__grid" d="M0 30.5H400M0 60.5H400M0 90.5H400"/>
-                    <path class="ui-stat__cover" fill-rule="evenodd" d=""/>
-                    <g class="ui-stat__bars"><rect rx="3" x="0.00" y="49.04" width="21.14" height="70.96"/><rect rx="3" x="29.14" y="40.86" width="21.14" height="79.14"/><rect rx="3" x="58.29" y="44.95" width="21.14" height="75.05"/><rect rx="3" x="87.43" y="36.76" width="21.14" height="83.24"/><rect rx="3" x="116.57" y="42.22" width="21.14" height="77.78"/><rect rx="3" x="145.71" y="34.04" width="21.14" height="85.96"/><rect rx="3" x="174.86" y="38.13" width="21.14" height="81.87"/><rect rx="3" x="204.00" y="29.94" width="21.14" height="90.06"/><rect rx="3" x="233.14" y="35.40" width="21.14" height="84.60"/><rect rx="3" x="262.29" y="25.85" width="21.14" height="94.15"/><rect rx="3" x="291.43" y="31.31" width="21.14" height="88.69"/><rect rx="3" x="320.57" y="23.12" width="21.14" height="96.88"/><rect rx="3" x="349.71" y="27.21" width="21.14" height="92.79"/><rect rx="3" x="378.86" y="16.30" width="21.14" height="103.70"/></g>
-                  </svg>
-                  <div class="ui-stat__axis" aria-hidden="true"><span>Week 1</span><span>Week 7</span><span>This week</span></div>
-                </div>
-              </div>
-            </div></div>
-          </div>
-        </article>
-        <article class="card card--row card--open span-6" id="svc-finance">
-          <h3>CRM and payment software</h3>
-          <p>CRM, financial systems and database tuning, written to federal compliance rules and checked against them.</p>
-          <div class="panel" data-fx="gradient-mesh" data-fx-seed="33" data-fx-params='{"drift":0}' data-fx-palette='{"bg":"#c6d3df","surface":"#d6e0e9","ink":"#25303a","accent":"#3f6a92"}'>
-            <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:420px;--ax:max(24px, 50% - 210px);--ay:calc(100% - 176px);--ay-sm:calc(100% - 160px)">
-              <div class="ui ui-notify" data-ui="notify">
-                <ul class="ui-notify__list" data-notify-list>
-                  <li class="ui-note"><span class="ui-agent ui-note__av" aria-hidden="true"></span><span class="ui-note__text"><span class="ui-note__title">Weekly run complete<time>now</time></span><span class="ui-note__body">Payments split to 14 lenders by loan terms</span></span><span class="ui-btn ui-btn--sm ui-note__btn">Open</span></li>
-                  <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Compliance checks passed<time>2m</time></span><span class="ui-note__body">Every rule logged against its account</span></span></li>
-                  <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Customer records synced<time>9m</time></span><span class="ui-note__body">CRM matched to the payment ledger</span></span></li>
-                </ul>
-              </div>
-            </div></div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="method" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="method-h">
-    <div class="wrap mo-pc__grid">
-      <div class="mo-pc__text">
-        <h2 id="method-h">How a learning path is built, in 4 steps</h2>
-        <ol class="mo-pc__steps">
-          <li class="mo-pc__step">
-            <h3>Role-based start in the LMS</h3>
-            <p>Each learner gets courses for their role, goals and learning style.</p>
-            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="A learner profile: finance officer, aiming for supervisor certification, video first">
-              <div class="d-win" aria-hidden="true">
-                <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>Course builder · Learners</span></div>
-                <div class="d-win__body">
-                  <div class="d-side"><span class="is-on"><i></i>Learners</span><span><i></i>Assessments</span><span><i></i>Paths</span><span><i></i>Certificates</span><span><i></i>Reports</span></div>
-                  <div class="d-main">
-                    <div class="d-main__head"><h4>Finance officer, seat 14</h4><span class="d-chip">Active</span></div>
-                    <dl class="d-kv"><dt>Goal</dt><dd>Supervisor certification</dd><dt>Learns best by</dt><dd>Video, then practice</dd></dl><div class="d-rows"><div class="d-row"><span class="d-thumb"></span><div><b>Finance officer onboarding</b><small>8 lessons · start here</small></div><span class="num">1</span><span class="d-chip">Assigned</span></div><div class="d-row"><span class="d-thumb"></span><div><b>Purchase card rules</b><small>4 lessons</small></div><span class="num">2</span><span class="d-chip">Assigned</span></div><div class="d-row"><span class="d-thumb"></span><div><b>Supervisor certification</b><small>14 lessons · certificate</small></div><span class="num">3</span><span class="d-chip d-chip--low">Locked</span></div></div>
-                  </div>
-                </div>
-              </div>
-            </figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>Assessment scoring in the LMS</h3>
-            <p>Results are scored as each learner finishes, and the platform shows which topics fall short.</p>
-            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="Assessment scores by topic, with reconciliations at 54 percent marked as a gap">
-              <div class="d-win" aria-hidden="true">
-                <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>Course builder · Assessments</span></div>
-                <div class="d-win__body">
-                  <div class="d-side"><span><i></i>Learners</span><span class="is-on"><i></i>Assessments</span><span><i></i>Paths</span><span><i></i>Certificates</span><span><i></i>Reports</span></div>
-                  <div class="d-main">
-                    <div class="d-main__head"><h4>Module 2 assessment</h4><span class="d-chip">78 of 100</span></div>
-                    <div class="d-score"><span>Budgeting<b>92%</b></span><div class="d-bar" style="--v:92%"><i></i></div></div><div class="d-score"><span>Reconciliations<b>54%</b></span><div class="d-bar d-bar--low" style="--v:54%"><i></i></div></div><div class="d-score"><span>Purchasing<b>81%</b></span><div class="d-bar" style="--v:81%"><i></i></div></div><div class="d-score"><span>Grant reporting<b>77%</b></span><div class="d-bar" style="--v:77%"><i></i></div></div><div class="d-score"><span>Records<b>86%</b></span><div class="d-bar" style="--v:86%"><i></i></div></div>
-                  </div>
-                </div>
-              </div>
-            </figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>LMS lessons for each gap</h3>
-            <p>Targeted lessons go onto the path for each weak topic, and topics already passed are skipped.</p>
-            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="The learning path with three reconciliation lessons added and two passed topics skipped">
-              <div class="d-win" aria-hidden="true">
-                <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>Course builder · Paths</span></div>
-                <div class="d-win__body">
-                  <div class="d-side"><span><i></i>Learners</span><span><i></i>Assessments</span><span class="is-on"><i></i>Paths</span><span><i></i>Certificates</span><span><i></i>Reports</span></div>
-                  <div class="d-main">
-                    <div class="d-main__head"><h4>Learning path, finance officers</h4><span class="d-chip">Updated</span></div>
-                    <div class="d-rows"><div class="d-row"><span class="d-thumb"></span><div><b>Bank statements</b><small>12 min video</small></div><span class="num">+</span><span class="d-chip">Added</span></div><div class="d-row"><span class="d-thumb"></span><div><b>Matching entries</b><small>Practice set</small></div><span class="num">+</span><span class="d-chip">Added</span></div><div class="d-row"><span class="d-thumb"></span><div><b>Month-end close</b><small>10 questions</small></div><span class="num">+</span><span class="d-chip">Added</span></div><div class="d-row"><span class="d-thumb"></span><div><b>Budgeting basics</b><small>Passed at 92%</small></div><span class="num">–</span><span class="d-chip d-chip--low">Skipped</span></div></div>
-                  </div>
-                </div>
-              </div>
-            </figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>LMS certificates and reports</h3>
-            <p>A pass issues the certificate, and supervisors see progress and overdue training in the accountability reports.</p>
-            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="A certificate issued, with the office's completion rate rising to 88 percent">
-              <div class="d-win" aria-hidden="true">
-                <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>Course builder · Certificates</span></div>
-                <div class="d-win__body">
-                  <div class="d-side"><span><i></i>Learners</span><span><i></i>Assessments</span><span><i></i>Paths</span><span class="is-on"><i></i>Certificates</span><span><i></i>Reports</span></div>
-                  <div class="d-main">
-                    <div class="d-main__head"><h4>Supervisor certification</h4><span class="d-chip">Issued</span></div>
-                    <dl class="d-kv"><dt>Learner</dt><dd>Finance office, seat 14</dd><dt>Final score</dt><dd>91 of 100</dd></dl><div class="d-score"><span>Finance office on time<b>88%</b></span><div class="d-bar" style="--v:88%"><i></i></div></div><div class="d-score"><span>Records office on time<b>73%</b></span><div class="d-bar" style="--v:73%"><i></i></div></div><div class="d-score"><span>Grants office on time<b>64%</b></span><div class="d-bar d-bar--low" style="--v:64%"><i></i></div></div>
-                  </div>
-                </div>
-              </div>
-            </figure>
-          </li>
-        </ol>
-      </div>
-      <div class="mo-pc__visuals frame"></div>
-    </div>
-  </section>
-
-  <section class="section" id="work" style="--h: 1" aria-labelledby="work-h">
-    <div class="wrap">
-      <div class="grid grid--top">
-        <h2 class="span-5" id="work-h">Past performance in software and eLearning</h2>
-        <p class="span-6 start-7">Led by founder Todd Rothman across several companies. Each row names the entity, so you can cite it correctly.</p>
-      </div>
-      <div class="grid grid--top" style="margin-top: var(--s-7)">
-        <ul class="rows span-6">
-          <li><span class="rows__name">Product Prep<small>AI learning and compliance platform for automotive training.</small></span><span class="rows__value">CEO</span></li>
-          <li><span class="rows__name">Eagle Pay<small>Auto loan banking software, built to federal compliance rules.</small></span><span class="rows__value">Up to $20M a week</span></li>
-          <li><span class="rows__name">Tamarind Learning<small>StewardAI, the course builder and platform architecture.</small></span><span class="rows__value">CTO</span></li>
-          <li><span class="rows__name">Streaming Tutors<small>On-demand Organic Chemistry I and II courses.</small></span><span class="rows__value">80+ hours each</span></li>
-          <li><span class="rows__name">wyzPREP<small>Online GMAT platform with live classes and coaching.</small></span><span class="rows__value">Co-founder</span></li>
-          <li><span class="rows__name">Stony Brook University<small>Pre-med tutoring center in the sciences.</small></span><span class="rows__value">Early 2000s</span></li>
-          <li><span class="rows__name">Patent application US20050165804A1<small>Interactive learning packages. Todd Rothman as inventor.</small></span><span class="rows__value">Filed</span></li>
-        </ul>
-        <div class="frame span-6 start-7" role="img" aria-label="Product Prep platform figures by 2020: 5,000 active users, 41,359 courses taken, 3,548 certifications issued">
-          <div class="d-card" aria-hidden="true">
-            <div class="d-card__row"><h5>Product Prep platform</h5><span class="d-chip">By 2020</span></div>
-            <div class="d-figs">
-              <div><span>Active users</span><b>5,000+</b></div>
-              <div><span>Courses taken</span><b>41,359</b></div>
-              <div><span>Certifications issued</span><b>3,548</b></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contracting" style="--h: 1" aria-labelledby="contracting-h">
-    <div class="wrap">
-      <div class="grid grid--top">
-        <div class="span-5">
-          <h2 id="contracting-h">Contract details for government buyers</h2>
-          <dl class="ids">
-            <div><dt>SAM status</dt><dd>Active</dd></div>
-            <div><dt>UEI</dt><dd>DHGZG1Z9CH55</dd></div>
-            <div><dt>CAGE</dt><dd>21KF0</dd></div>
-          </dl>
-          <ul class="rows">
-            <li><span class="rows__name">Custom computer programming</span><span class="rows__value">541511</span></li>
-            <li><span class="rows__name">Computer systems design</span><span class="rows__value">541512</span></li>
-            <li><span class="rows__name">Other computer related services</span><span class="rows__value">541519</span></li>
-            <li><span class="rows__name">Computer training</span><span class="rows__value">611420</span></li>
-            <li><span class="rows__name">Professional and management training</span><span class="rows__value">611430</span></li>
-            <li><span class="rows__name">Computing infrastructure and hosting</span><span class="rows__value">518210</span></li>
-          </ul>
+        <div class="span-5 stack-4">
+          <h2 id="patent-h">A U.S. patent application for interactive lessons</h2>
+          <span class="patent-ic"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5c1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5c.7.7 1.3 1.5 1.5 2.5m0 4h6m-5 4h4"/></svg></span>
+          <p>Founder Todd Rothman is the named inventor on U.S. Patent Application US20050165804A1, a system and process for generating interactive learning packages.</p>
+          <p>It describes how a computer builds an academic lesson a student works through, the idea every course platform we have built since goes back to.</p>
+          <p><a class="link" target="_blank" href="https://patents.google.com/patent/US20050165804A1/en" rel="noopener">Read the application</a></p>
         </div>
         <div class="span-6 start-7">
-          <div class="panel frame">
-            <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout":"hub","alt":"The services offered under these codes: software builds, AI pilots, LMS and eLearning, training portals, CRM and finance systems, and dashboards.","center":{"label":"Todd's Test Prep","icon":"ui:landmark"},"spokes":[{"label":"Software builds","icon":"ui:file-code"},{"label":"AI pilots","icon":"ui:bot"},{"label":"LMS and eLearning","icon":"ui:layers"},{"label":"Training portals","icon":"ui:monitor"},{"label":"CRM and finance","icon":"ui:database"},{"label":"Dashboards","icon":"ui:chart-column"}]}</script></div>
+          <div class="sheet" role="img" aria-label="The patent application's cover page, with a flow from a subject chosen to a lesson built, quizzed and packaged">
+            <div class="sheet__page" aria-hidden="true">
+              <div class="sheet__head"><span>United States patent application</span><span>2005</span></div>
+              <div class="sheet__no">US 2005/0165804 A1</div>
+              <div class="sheet__title">System and process for generating interactive learning packages</div>
+              <div class="sheet__flow">
+                <svg viewBox="0 0 360 170">
+                  <rect x="4" y="8" width="104" height="34" rx="4"/><text x="56" y="29" text-anchor="middle">Subject chosen</text>
+                  <rect x="128" y="8" width="104" height="34" rx="4"/><text x="180" y="29" text-anchor="middle">Content pulled</text>
+                  <rect x="252" y="8" width="104" height="34" rx="4"/><text x="304" y="29" text-anchor="middle">Lesson built</text>
+                  <rect x="128" y="96" width="104" height="34" rx="4"/><text x="180" y="117" text-anchor="middle">Quiz added</text>
+                  <rect x="252" y="96" width="104" height="34" rx="4"/><text x="304" y="117" text-anchor="middle">Package issued</text>
+                  <rect x="4" y="96" width="104" height="34" rx="4"/><text x="56" y="117" text-anchor="middle">Student works</text>
+                  <path d="M108 25h20M232 25h20M304 42v54M252 113h-20M128 113h-20"/>
+                  <path d="M56 130v24h248v-24" stroke-dasharray="3 3"/>
+                </svg>
+              </div>
+            </div>
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="capabilities" style="--h: 1" aria-labelledby="cap-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cap-h">Seven kinds of software we build and run</h2>
+        <p>One team from the database to the screen, so nothing is handed between vendors halfway.</p>
+      </div>
+      <ul class="caps">
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg><h3>Learning management systems</h3><p>Our own LMS, leased under your name or changed to fit.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></svg><h3>Custom business software</h3><p>Line-of-business apps, CRM and payment systems.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18V5m3 8a4.17 4.17 0 0 1-3-4a4.17 4.17 0 0 1-3 4m8.598-6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></svg><h3>AI request triage</h3><p>Requests sorted and drafted, a person approves.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8m-4-4v4"/></svg><h3>eLearning courses</h3><p>Courses, assessments and certificates, video first.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16m-3-4V9m-5 8V5M8 17v-3"/></svg><h3>Reporting dashboards</h3><p>Completions, overdue training and payment runs.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"/></svg><h3>Cloud migrations</h3><p>Older systems moved to the cloud, data intact.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg><h3>Screen and UX redesigns</h3><p>Screens redrawn around how staff really work.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio" style="--h: 2; --hm: 1" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div><h2 id="work-h">Client projects in banking, training and education</h2><p>Six platforms, each one led by founder Todd Rothman.</p></div>
+      </div>
+      <ul class="work-grid">
+        <li><article class="work">
+          <div class="work__pic work__pic--shot"><img src="assets/img/work-eaglepay-960.webp" srcset="assets/img/work-eaglepay-500.webp 500w, assets/img/work-eaglepay-960.webp 960w" sizes="(max-width: 639px) 50vw, (max-width: 1023px) 50vw, 33vw" width="960" height="540" alt="Colonial Transfer's Eagle Pay site: Simplify Your Finances, with a link to how it works" loading="lazy" decoding="async"></div>
+          <div class="work__body"><span class="work__tag">Finance · Automotive</span><h3>Eagle Pay CRM</h3><p>Banking software for auto loans, with payment rules automated to federal compliance. It handles up to $20M a week.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic work__pic--shot"><img src="assets/img/work-tamarind-960.webp" srcset="assets/img/work-tamarind-500.webp 500w, assets/img/work-tamarind-960.webp 960w" sizes="(max-width: 639px) 50vw, (max-width: 1023px) 50vw, 33vw" width="960" height="540" alt="Tamarind Learning course page for Investing Basics, with the lesson outline" loading="lazy" decoding="async"></div>
+          <div class="work__body"><span class="work__tag">Education · AI</span><h3>Tamarind Learning</h3><p>Enterprise eLearning and its course builder, StewardAI. Todd led the platform's architecture as CTO.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic work__pic--shot"><img src="assets/img/work-prodprep-960.webp" srcset="assets/img/work-prodprep-500.webp 500w, assets/img/work-prodprep-960.webp 960w" sizes="(max-width: 639px) 50vw, (max-width: 1023px) 50vw, 33vw" width="960" height="540" alt="Product Prep home page: dealership training with a dashboard shown on a laptop" loading="lazy" decoding="async"></div>
+          <div class="work__body"><span class="work__tag">Training · Compliance</span><h3>Product Prep</h3><p>AI learning platform for automotive training: 5,000+ active users and 3,548 certifications by 2020.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic work__pic--shot"><img src="assets/img/work-streamingtutors-960.webp" srcset="assets/img/work-streamingtutors-500.webp 500w, assets/img/work-streamingtutors-960.webp 960w" sizes="(max-width: 639px) 50vw, (max-width: 1023px) 50vw, 33vw" width="960" height="540" alt="Streaming Tutors home page: today's most effective strategies to getting an A in your science course" loading="lazy" decoding="async"></div>
+          <div class="work__body"><span class="work__tag">Online learning</span><h3>Streaming Tutors</h3><p>On-demand courses with more than 80 hours each for Organic Chemistry I and II.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic"><div class="work__ui" role="img" aria-label="A GMAT practice report: score 680, with verbal and quant progress">
+            <div class="mini" aria-hidden="true"><div class="mini__head"><span>GMAT practice test 4</span><span class="mini__chip">680</span></div><div class="mini__row"><span>Verbal</span><b>82%</b></div><div class="mini__bar" style="--v:82%"><i></i></div><div class="mini__row"><span>Quant</span><b>71%</b></div><div class="mini__bar" style="--v:71%"><i></i></div></div>
+          </div></div>
+          <div class="work__body"><span class="work__tag">Test prep</span><h3>wyzPREP</h3><p>Online GMAT platform with live classes, practice tools, score reports and one-to-one coaching.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic work__pic--shot"><img src="assets/img/work-stonybrook-960.webp" srcset="assets/img/work-stonybrook-500.webp 500w, assets/img/work-stonybrook-960.webp 960w" sizes="(max-width: 639px) 50vw, (max-width: 1023px) 50vw, 33vw" width="960" height="540" alt="Todd Rothman's Rate My Professors page for Stony Brook chemistry: 5 out of 5 from 40 ratings, 100% would take again" loading="lazy" decoding="async"></div>
+          <div class="work__body"><span class="work__tag">Higher education</span><h3>Stony Brook tutoring</h3><p>Courses and teaching for the university's pre-med tutoring center in the sciences, in person and online.</p></div>
+        </article></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="promise" data-moment="letters-assemble" aria-labelledby="promise-h">
+    <div class="wrap">
+      <h2 class="mo-la__type" id="promise-h">Built for every learner</h2>
+      <p class="mo-la__sub">We call software done when the person using it learns faster or finishes sooner, and not before.</p>
     </div>
   </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
+<footer class="footer closing footer--dark ground-inverse close-v2" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Talk to the leadership about your bid</h2>
-        <p>Send the solicitation number. We reply within 24 hours with our capability statement.</p>
+    <div class="closing__cta close--photo">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Let's build what's next</p>
+          <h2 id="close-h">Tell us about your project</h2>
+          <p>Send a few lines on what you need built. Todd answers himself, within 24 hours.</p>
+        </div>
+        <a class="btn btn--primary btn--xl" href="mailto:trothman@toddtutor.com?subject=Project%20enquiry">Email Todd<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="mailto:hello@toddstestprep.example?subject=Briefing%20request">Request a briefing<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <div class="close__media">
+        <img src="assets/img/photo-f95197986.webp" srcset="assets/img/photo-f95197986-500.webp 500w, assets/img/photo-f95197986-960.webp 960w, assets/img/photo-f95197986.webp 1280w" sizes="(max-width: 639px) 1300px, 100vw" width="1280" height="810" alt="A snowy peak lit gold at dawn above dark pine forest" style="--pos: 50% 40%" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+      </div>
     </div>
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
           <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Todd's Test Prep</a>
-          <p class="footer__lede">Software, AI and LMS for public agencies.</p>
+          <p class="footer__lede">Technology for a brighter tomorrow.</p>
         </div>
-        <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="#svc-software">Custom software</a></li><li><a href="#svc-ai">AI automation</a></li><li><a href="#svc-finance">CRM and finance</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>LMS</h3><ul><li><a href="#lms">LMS lease</a></li><li><a href="#method">Learning paths</a></li><li><a href="#svc-reports">Dashboards</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#work">Past performance</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Contracting</h3><ul><li><a href="#contracting">NAICS and CAGE</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#portfolio">Portfolio</a></li><li><a href="#capabilities">Capabilities</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>About</h3><ul><li><a href="#patent">Patent application</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>Government</h3><p class="ids-line">SAM active · UEI DHGZG1Z9CH55 · CAGE 21KF0</p></div>
       </div>
       <div class="footer__legal">
         <span>&copy; 2026 Todd's Test Prep, LLC</span>
-        <div class="socials"></div>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
       </div>
     </div>
   </div>
 </footer>
 
 <nav class="actionbar" aria-label="Quick actions">
-  <a class="btn btn--primary" href="mailto:hello@toddstestprep.example?subject=Briefing%20request">Request a briefing</a>
+  <a class="btn btn--primary" href="mailto:trothman@toddtutor.com?subject=Project%20enquiry">Email Todd</a>
 </nav>
 
-<script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
-<script type="module" src="assets/diagrams/mount.js"></script>
+<script type="module" src="assets/scripts.js"></script>
 </body>
 </html>
