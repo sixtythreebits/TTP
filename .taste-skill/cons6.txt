@@ -1,0 +1,91 @@
+consistency  c:\inetpub\TTP\index.html
+--quick: not checked: scroll-linked (stepping), scroll-reveal (the reveal walk; IntersectionObserver reveals are read), hover-spill, hidden-visual, loop-pause, forms, reduced-motion, the dead-IntersectionObserver walk (hidden content is read with scripts off and under reduced motion), hover-move, hero-screen (rhythm: no width of this run is one it runs at), section-height (rhythm: no width of this run is one it runs at), section-air (rhythm: no width of this run is one it runs at), one-section (rhythm: no width of this run is one it runs at), one-heading (rhythm: no width of this run is one it runs at), container-edges (rhythm: no width of this run is one it runs at), row-lines (rhythm: no width of this run is one it runs at), split-pair (rhythm: no width of this run is one it runs at), motion-layer (motion-hooks: no width of this run is one it runs at), count-text (motion-hooks: no width of this run is one it runs at), loop-cycle (motion-hooks: no width of this run is one it runs at). Still told: IntersectionObserver reveals (scroll-reveal), held sections (pinned) and CSS scroll timelines (scroll-linked); faults inside held or [data-big-scene] sections are WARNs
+
+390x844  12 screens  0 FAIL  10 WARN
+  WARN cut-text        div.d-rows > div.d-row:nth-of-type(1) > div > b  "Federal records compliance"
+       shortened with an ellipsis (and 1 more like it: "Finance officer onboardi")  [390-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cut-text        div.ui.ui-panel > ul.ui-checks__list > li.ui-check:nth-of-type(3) > span.ui-check__label  "Load test with 2,000 users"
+       cut 9px at the bottom by the overflow of article#svc-software > div.panel: a fragment run out through its panel's edge  [390-04-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cta             section#services  "Four kinds of work we take on. Support i"
+       a section over 1.5 screens long with no link or button in it  [390-05-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#method  "How a learning path is built, in 4 steps"
+       a section over 1.5 screens long with no link or button in it  [390-07-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN text-contrast   div.at-rise.fit > div.ui.ui-panel > div.ui-chat__input > span.ui-chat__ph  "Write a message"
+       3 lines of text in drawn mocks read under 4.5:1 (2 colour pairs), the worst "Write a message" in #5c8e96 on #f7f9f8 at 3.45:1  [390-06-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN section-gaps    main#top > section.hero.hero--collage / section#lms
+       118px between these sections, -43% against the median 206px  [390-03-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN nav-labels      header.nav > div.wrap.nav__bar > a.nav__logo  "Todd's Test Prep"
+       "Todd's Test Prep" opens a section headed "Custom software, AI and LMS for public agencies"  [390-02-nav-labels.jpg]
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link  "Services"
+       "Services" opens a section headed "Four kinds of work we take on. Support is set per "
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(2)  "AI automationRequests sorted and routed"
+       "AI automationRequests sorted and routed" opens a section headed "AI triage for service requests"
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link  "Experience"
+       "Experience" opens a section headed "Past performance in software and eLearning"
+       fix: name each nav link after the heading of the section it opens
+
+first screen at 1280, 1152, 1024, 896, 768  0 FAIL  0 WARN
+
+the page at 320x640, walked for what runs past the screen's edge  0 FAIL
+
+checks
+  PASS assets                 PASS shader-lint            PASS gl-fallback            
+  PASS empty-visual           PASS hero-fill              PASS flush                  
+  PASS placeholder            PASS sample-label           PASS caption                
+  PASS credit-wall            PASS nav                    PASS nav-covers             
+  PASS spill                  PASS off-viewport           PASS fold-card              
+  SKIP hover-spill            PASS overlap-text           PASS collide                
+  PASS tap-size               PASS row-gap                WARN cut-text               
+  PASS fold-cut               PASS marquee                SKIP scroll-linked          
+  SKIP scroll-reveal          PASS pinned                 SKIP loop-pause             
+  SKIP reduced-motion         PASS hidden-content         PASS webgl                  
+  PASS no-visual              PASS text-only              PASS card-visual            
+  SKIP hidden-visual          PASS card-family            PASS card-layout            
+  PASS nesting                PASS effect-repeat          PASS ui-fit                 
+  PASS ui-centre              PASS dark-ground            PASS button-styles          
+  PASS button-shape           PASS same-action            PASS button-picture         
+  WARN cta                    PASS pricing-tiers          PASS copy-headline          
+  PASS copy-fact              PASS copy-headings          PASS copy-buttons           
+  PASS copy-actions           PASS heading-scale          PASS stagger                
+  PASS top-stagger            PASS off-grid               PASS col-edge               
+  PASS right-edge             PASS centre-axis            PASS tilt                   
+  PASS contrast               WARN text-contrast          PASS body-size              
+  PASS busy-ground            WARN section-gaps           PASS proximity              
+  PASS hole                   PASS links                  SKIP forms                  
+  PASS photo-upscale          PASS photo-set              PASS photo-credit           
+  PASS nav-family             WARN nav-labels             PASS link-styles            
+  PASS heading-align          PASS label-centre           PASS fake-button            
+  PASS stranded-action        PASS orphan                 PASS unit-break             
+  PASS tab-wrap               PASS effects-fit            PASS fade-cut               
+  PASS photo-weight           PASS copy-length            PASS nav-current            
+  PASS progress-bar           PASS photo-repeat           PASS button-contrast        
+  PASS photo-print            PASS grounds                PASS split-align            
+  PASS fact-agree             PASS fold-action            PASS action-count           
+  PASS one-screen             SKIP hover                  SKIP hover-move             
+  PASS product-shown          PASS same-object            PASS font-load              
+  PASS visual-caption         PASS visual-empty           PASS effect-kind            
+  PASS hero-enter             PASS moment-none            PASS street-number          
+  PASS postcode               PASS coordinates            PASS company-number         
+  PASS phone-number           SKIP hero-screen            SKIP section-height         
+  SKIP section-air            SKIP one-section            SKIP one-heading            
+  SKIP container-edges        SKIP row-lines              SKIP split-pair             
+  SKIP motion-layer           SKIP count-text             SKIP loop-cycle             
+  PASS section-tile           PASS empty-area             PASS a11y-name              
+  PASS img-alt                PASS field-label            PASS heading-order          
+  PASS tabindex               PASS focus-ring             PASS focus-visible          
+  PASS focus-hidden           PASS skip-link              PASS menu-toggle            
+  PASS lang                   PASS page-meta              PASS share-meta             
+  PASS action-repeat          PASS map-link               PASS open-now               
+  PASS assumed                PASS run-on                 PASS form-fields            
+  PASS form-send              
+
+total  0 FAIL  10 WARN  (crops and report.json in c:\inetpub\TTP\.taste-skill\consistency)

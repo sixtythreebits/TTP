@@ -1,0 +1,417 @@
+consistency  c:\inetpub\TTP\index.html
+
+1440x900  11 screens, 1 held section  6 FAIL  18 WARN
+  FAIL no-visual       section#work  "Past performance, by entity"
+       pictures, effects and mocks cover 13% of this section; a feature section needs a visual (about 25% or more)  [1440-15-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  FAIL copy-headings   article#svc-reports > h3  "Training dashboards for supervisors"
+       "Training dashboards for supervisors" names no product, part, place or section (8 headings like it; at most one brand line per page) (and 7 more like it: "CRM and payment systems", "A learner profile by rol", "Assessment scores by top", "Lessons for each gap", ...)  [1440-11-copy-headings.jpg]
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL text-contrast   article#svc-ai > p  "A request comes in, AI sorts it and draf"
+       body text in #356a72 on #f7f9f8 reads 5.75:1 (needs 7:1); 4 like it, like "Line-of-business apps,", "Dashboards for complet", "CRM, financial systems"  [1440-09-text-contrast.jpg]
+       fix: body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels
+  WARN cut-text        div.d-rows > div.d-row:nth-of-type(1) > div > b  "Federal records compliance"
+       shortened with an ellipsis (and 2 more like it: "Finance officer onboardi", "Supervisor certification")  [1440-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN scroll-linked   section#method > div.wrap.mo-pc__grid  "How a learning path is built, in 4 steps"
+       held on screen for 1 screen of scroll (position: sticky), and 8 parts inside change as the page scrolls through it (colour, opacity, moves): h3, h3, figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(1), figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(2), ... (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [1440-18-scroll-linked.jpg]
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  WARN scroll-reveal   section#method  "How a learning path is built, in 4 steps"
+       starts "border-left-color" (0.3 s) the moment it is scrolled into view (an IntersectionObserver) on li.mo-pc__step:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [1440-13-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN cta             section#method  "How a learning path is built, in 4 steps"
+       a section over 1.5 screens long with no link or button in it  [1440-14-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN col-edge        section#lms > div.wrap > div.ui.app > div.app__pane.app__pane--open  "Records compliance · Lesson 3, draft 2 3"
+       the second column starts at 3 places: 614px (section#lms), 732px (section.hero.hero--collage, section#services, section#method, section#contracting), 949px (section#work)  [1440-05-col-edge.jpg]
+       fix: start the second column of every split on the same one or two grid columns
+  WARN text-contrast   div.app__pane.app__pane--open > div.ui.ui-doc > aside.ui-doc__note.ui-panel > div.ui-doc__where  "Course builder check, lesson 3"
+       11 lines of text in drawn mocks read under 4.5:1 (4 colour pairs), the worst "Course builder check, le" in #63969d on #f7f9f8 at 3.13:1  [1440-06-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN section-gaps    main#top > section.hero.hero--collage / section#lms
+       180px between these sections, -31% against the median 261px  [1440-07-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#lms / section#services
+       188px between these sections, -28% against the median 261px  [1440-10-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#contracting / footer#contact
+       352px between these sections, +35% against the median 261px  [1440-17-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN nav-labels      header.nav > div.wrap.nav__bar > a.nav__logo  "Todd's Test Prep"
+       "Todd's Test Prep" opens a section headed "Custom software, AI and LMS for public agencies"  [1440-02-nav-labels.jpg]
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link  "Services"
+       "Services" opens a section headed "Four kinds of work we take on. Support is set per "  [1440-03-nav-labels.jpg]
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(2)  "AI automationRequests sorted and routed"
+       "AI automationRequests sorted and routed" opens a section headed "AI triage for service requests"
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link  "Experience"
+       "Experience" opens a section headed "Past performance, by entity"  [1440-04-nav-labels.jpg]
+       fix: name each nav link after the heading of the section it opens
+  WARN fade-cut        ul.ui-notify__list > li.ui-note:nth-of-type(3) > span.ui-note__text > span.ui-note__title  "Customer records synced 9m"
+       2 lines of div.ui.ui-notify fade out under its edge ("Customer records synce", "9m"): drawn at a fraction of #06525c on #fffeff, half-erased  [1440-12-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN copy-length     section#work  "Past performance, by entity"
+       1 section over 90 words a screen outside the UI mocks ("Past performance, by ent" 104); 52 words a screen across the page (417 words in 8 screens): a tech page says it in about 80 or fewer  [1440-16-copy-length.jpg]
+       fix: cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences
+  WARN nav-current     header.nav
+       the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)  [1440-08-nav-current.jpg]
+       fix: mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls
+  WARN action-repeat   header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "request a capability statement"
+       "request a capability statement" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1440-19-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+  FAIL hidden-content  figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(2) > div.d-card > div.d-card__row > h5  "Module assessment"
+       with no IntersectionObserver callback (a script that never gets that far) 29 lines stay hidden on screen 5, 4 s after load (opacity 0): "78 of 100", "Budgeting92%", "92%": the page shows it only when a script reveals it  [1440-io-01-hidden-content.jpg]
+       fix: show the content at rest: the hidden state only under a class the script adds on its live path, never in the plain CSS (prefers-reduced-motion and a script that never runs show the finished page)
+  FAIL hidden-content  figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(1) > div.d-card > div.d-card__row > h5  "Learner profile"
+       with no IntersectionObserver callback (a script that never gets that far) 10 lines stay hidden on screen 6, 4 s after load (opacity 0): "Active", "Role", "Finance officer": the page shows it only when a script reveals it  [1440-io-02-hidden-content.jpg]
+       fix: show the content at rest: the hidden state only under a class the script adds on its live path, never in the plain CSS (prefers-reduced-motion and a script that never runs show the finished page)
+  WARN container-edges div.wrap.mo-pc__grid > div.mo-pc__text > ol.mo-pc__steps > li.mo-pc__step:nth-of-type(1)  "A learner profile by role Each learner g"
+       4 text blocks start on a left line at x 106, 26px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also "Assessment scores by topic Resul", "Lessons for each gap Targeted le", "Certificates and reports A pass ") (it is in a scroll scene: told as a WARN) (SR-6)  [1440-rhythm-02-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL split-pair      section#work > div.wrap > div.grid.grid--top:nth-of-type(2)  "Product PrepAI learning and compliance p"
+       the split's columns are off the page's one pair of lines: its right column starts at x 949, the first split's at 732; its right column starts at x 949, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (SR-8)  [1440-rhythm-01-split-pair.jpg]
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+
+1024x768  11 screens  7 FAIL  13 WARN
+  FAIL cut-text        div.d-rows > div.d-row:nth-of-type(5) > div > small  "5 lessons · video first"
+       cut 8px at the bottom by the overflow of section.hero.hero--collage > div.wrap > div.hero-text.grid > div.hero__art.span-6  [1024-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL cut-text        div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l  "Request"
+       runs past the edge of its box div.panel > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 3 more like it: "Reply", "Routed", "Logged")  [1024-10-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL off-grid        div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--secondary  "See past performance"
+       left edge at 89px, 9px off the page margin at 80px (45 elements, like p.hero__proof)  [1024-02-off-grid.jpg]
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL contrast        div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l  "Request"
+       body text over a effect reads at 3.4:1 at its worst tenth (needs 4.5:1) (and 2 more like it: "Reply", "Logged")  [1024-11-contrast.jpg]
+       fix: put the text on a calm part of the picture, or on a solid panel
+  FAIL text-contrast   article#svc-ai > p  "A request comes in, AI sorts it and draf"
+       body text in #356a72 on #f7f9f8 reads 5.75:1 (needs 7:1); 4 like it, like "Line-of-business apps,", "Dashboards for complet", "CRM, financial systems"  [1024-12-text-contrast.jpg]
+       fix: body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels
+  FAIL section-gaps    section#services / section#method
+       671px between these sections, +222% against the median 209px  [1024-18-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL section-gaps    section#method / section#work
+       650px between these sections, +212% against the median 209px  [1024-19-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN cut-text        div.d-rows > div.d-row:nth-of-type(1) > div > b  "Federal records compliance"
+       shortened with an ellipsis (and 8 more like it: "Finance officer onboardi", "Grant reporting basics", "Supervisor certification", "Data privacy refresher", ...)  [1024-03-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN scroll-linked   section#method > div.wrap.mo-pc__grid > div.mo-pc__visuals.frame > figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(1)  "Learner profile Active Role Finance offi"
+       fades with the scroll and changes back when the scroll goes back (opacity), eased after the scroll stops; 7 more parts of this section change with the scroll too (figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(2), figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(3), figure.mo-pc__visual.mo-pc__visual--lit:nth-of-type(4), h3, ...) (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [1024-14-scroll-linked.jpg]
+       fix: remove the scroll-driven motion; motion lives inside a visual as a small loop
+  WARN scroll-reveal   section#method  "How a learning path is built, in 4 steps"
+       starts "border-left-color" (0.3 s) the moment it is scrolled into view (an IntersectionObserver) on li.mo-pc__step:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [1024-15-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN no-visual       section#work  "Past performance, by entity"
+       pictures, effects and mocks cover 15% of this section; a feature section needs a visual (about 25% or more)  [1024-17-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN cta             section#method  "How a learning path is built, in 4 steps"
+       a section over 1.5 screens long with no link or button in it  [1024-16-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN text-contrast   div.ui-win__main > ul.ui-win__rows > li.ui-win__row:nth-of-type(1) > span.ui-win__st  "Ready"
+       8 lines of text in drawn mocks read under 4.5:1 (2 colour pairs), the worst "Ready" in #5a8d95 on #f7f9f8 at 3.5:1  [1024-06-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN section-gaps    main#top > section.hero.hero--collage / section#lms
+       139px between these sections, -33% against the median 209px  [1024-07-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN fade-cut        div.d-rows > div.d-row:nth-of-type(4) > div > small  "14 lessons · certificate"
+       2 lines of div.ly-piece.ly-piece--main fade out under its edge ("14 lessons · certifica", "97"): drawn at a fraction of #7b8086 on #ffffff, half-erased  [1024-04-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN fade-cut        div.ui.ui-doc > aside.ui-doc__note.ui-panel > div.ui-doc__kind > span:nth-of-type(2)  "Source"
+       3 lines of div.ui.ui-doc fade out under its edge ("Source", "Link your agency's ret", "Course builder check, "): drawn at a fraction of #06525c on #f7f9f8, half-erased  [1024-08-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN fade-cut        li.ui-note:nth-of-type(3) > span.ui-note__text > span.ui-note__title > time  "9m"
+       a line of div.ui.ui-notify fades out under its edge ("9m"): drawn at a fraction of #5c8e96 on #fffeff, half-erased  [1024-13-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN copy-length     h1#hero-h  "Custom software, AI and LMS for public a"
+       a headline of 8 words on 5 lines at 53.4px: a paragraph set in display type  [1024-05-copy-length.jpg]
+       fix: cut the heading to one short line (2 to 12 words) and move the rest into the text under it
+  WARN nav-current     header.nav
+       the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)  [1024-09-nav-current.jpg]
+       fix: mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls
+  WARN action-repeat   header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "request a capability statement"
+       "request a capability statement" shows 2 times on the first screen at 1024px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1024-20-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+
+820x1180  10 screens  12 FAIL  8 WARN
+  FAIL cut-text        div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l  "Request"
+       runs past the edge of its box div.panel > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 3 more like it: "Reply", "Routed", "Logged")  [820-03-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL contrast        div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l  "Request"
+       body text over a effect reads at 3.4:1 at its worst tenth (needs 4.5:1) (and 2 more like it: "Reply", "Logged")  [820-04-contrast.jpg]
+       fix: put the text on a calm part of the picture, or on a solid panel
+  FAIL text-contrast   article#svc-ai > p  "A request comes in, AI sorts it and draf"
+       body text in #356a72 on #f7f9f8 reads 5.75:1 (needs 7:1); 4 like it, like "Line-of-business apps,", "Dashboards for complet", "CRM, financial systems"  [820-05-text-contrast.jpg]
+       fix: body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels
+  FAIL section-gaps    section#services / section#method
+       747px between these sections, +295% against the median 189px  [820-08-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL hole            section#services  "Four kinds of work we take on. Support i"
+       an empty hole 546x574px inside the section (49% of the screen's height), with content above and below it  [820-06-hole.jpg]
+       fix: close the empty space: move the content together, or give the space the visual it lacks
+  WARN cut-text        div.ui-win__main > ul.ui-win__rows > li.ui-win__row:nth-of-type(3) > span.ui-win__who  "Human resources"
+       shortened with an ellipsis (and 1 more like it: "Payments split to 14 len")  [820-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN text-contrast   div.ui-win__main > ul.ui-win__rows > li.ui-win__row:nth-of-type(2) > span.ui-win__age  "9m"
+       18 lines of text in drawn mocks read under 4.5:1 (3 colour pairs), the worst "9m" in #5a8d95 on #edf2f1 at 3.27:1  [820-02-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN section-gaps    section#contracting / footer#contact
+       302px between these sections, +60% against the median 189px  [820-10-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN fade-cut        li.ui-note:nth-of-type(3) > span.ui-note__text > span.ui-note__title > time  "9m"
+       a line of div.ui.ui-notify fades out under its edge ("9m"): drawn at a fraction of #5c8e96 on #fffeff, half-erased  [820-07-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN empty-area      section#services  "Four kinds of work we take on. Support i"
+       42% of the section is empty: 448px of empty rows between its content, 464px under its last (div.ui.ui-panel), in its 2168px of rows (WARN over 35%, FAIL over 50%)  [820-09-empty-area.jpg]
+       fix: fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)
+  WARN empty-area      footer#contact  "Get our capability statement for your fi"
+       44% of the section is empty: 368px of empty rows between its content, 7% beside content that covers under half the container, in its 988px of rows (WARN over 35%, FAIL over 50%)  [820-11-empty-area.jpg]
+       fix: fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)
+  FAIL section-height  section#method  "How a learning path is built, in 4 steps"
+       the scene's section is 1543px tall (1.3 screens), 363px over one screen (1180px): every section after the hero is one screen or two, 2px either way; a pinned scene is (hold + 1) screens tall, so write data-big-scene-opts='{"hold": 1}' (two screens) and keep --h on the section (SR-2)  [820-rhythm-01-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#work  "Past performance, by entity Led by found"
+       the section is 1194px tall (1 screens), 14px over one screen (1180px): every section after the hero is one screen or two, 2px either way (SR-2)  [820-rhythm-02-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#contracting  "Contract details for your file SAM statu"
+       the section starts at 7457px, 377px below the screen grid (6 x 1180px): sections start on whole screens (SR-2)  [820-rhythm-03-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer#contact  "Get our capability statement for your fi"
+       the section starts at 8637px, 377px below the screen grid (7 x 1180px): sections start on whole screens (SR-2)  [820-rhythm-04-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#work  "Past performance, by entity Led by found"
+       the section starts at 6263px, 363px below the screen grid (5 x 1180px): sections start on whole screens (SR-2)  [820-rhythm-05-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  WARN section-air     section#services  "Four kinds of work we take on. Support i"
+       screen group 2 of this two-screen section fills 36.3% of a screen: 40% or more (25% WARN) (SR-3)  [820-rhythm-08-section-air.jpg]
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  FAIL one-section     section#work  "Past performance, by entity Led by found"
+       the screen at scroll 7080px (stride 6) shows 305px of section 5 and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [820-rhythm-06-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     section#contracting  "Contract details for your file SAM statu"
+       the screen at scroll 8260px (stride 7) shows 305px of section 6 beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [820-rhythm-07-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  WARN one-section     section#method  "How a learning path is built, in 4 steps"
+       the screen at scroll 5900px (stride 5) shows 291px of section 4 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (it is in a scroll scene: told as a WARN) (SR-4)  [820-rhythm-09-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+
+768x1024  10 screens  14 FAIL  6 WARN
+  FAIL cut-text        div.d-rows > div.d-row:nth-of-type(6) > div > small  "4 lessons · final assessment"
+       cut 13px at the bottom by the overflow of section.hero.hero--collage > div.wrap > div.hero-text.grid > div.hero__art.span-6 (and 2 more like it: "233", "Published")  [768-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL cut-text        div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l  "Request"
+       runs past the edge of its box div.panel > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 3 more like it: "Reply", "Routed", "Logged")  [768-05-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL contrast        div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l  "Request"
+       body text over a effect reads at 3.4:1 at its worst tenth (needs 4.5:1) (and 2 more like it: "Reply", "Logged")  [768-06-contrast.jpg]
+       fix: put the text on a calm part of the picture, or on a solid panel
+  FAIL text-contrast   article#svc-ai > p  "A request comes in, AI sorts it and draf"
+       body text in #356a72 on #f7f9f8 reads 5.75:1 (needs 7:1); 4 like it, like "Line-of-business apps,", "Dashboards for complet", "CRM, financial systems"  [768-07-text-contrast.jpg]
+       fix: body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels
+  FAIL section-gaps    section#services / section#method
+       591px between these sections, +213% against the median 189px  [768-10-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL hole            section#contracting  "Contract details for your file"
+       an empty hole 312x377px inside the section (37% of the screen's height), with content above and below it  [768-11-hole.jpg]
+       fix: close the empty space: move the content together, or give the space the visual it lacks
+  WARN cut-text        div.ui-win__main > ul.ui-win__rows > li.ui-win__row:nth-of-type(3) > span.ui-win__who  "Human resources"
+       shortened with an ellipsis (and 1 more like it: "Every rule logged agains")  [768-03-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cut-text        ul.ui-notify__list > li.ui-note:nth-of-type(1) > span.ui-note__text > span.ui-note__body  "Payments split to 14 lenders by loan ter"
+       cut 11px at the right by the overflow of article#svc-finance > div.panel: a fragment run out through its panel's edge  [768-08-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN text-contrast   div.ui-win__main > ul.ui-win__rows > li.ui-win__row:nth-of-type(2) > span.ui-win__age  "9m"
+       18 lines of text in drawn mocks read under 4.5:1 (3 colour pairs), the worst "9m" in #5a8d95 on #edf2f1 at 3.27:1  [768-04-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN fade-cut        div.d-rows > div.d-row:nth-of-type(3) > div > b  "Grant reporting basics"
+       2 lines of div.ly-piece.ly-piece--main fade out under its edge ("Grant reporting basics", "Supervisor certificati"): drawn at a fraction of #16181a on #ffffff, half-erased  [768-02-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN fade-cut        li.ui-note:nth-of-type(3) > span.ui-note__text > span.ui-note__title > time  "9m"
+       a line of div.ui.ui-notify fades out under its edge ("9m"): drawn at a fraction of #5c8e96 on #fffeff, half-erased  [768-09-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  FAIL section-height  section#method  "How a learning path is built, in 4 steps"
+       the scene's section is 1464px tall (1.4 screens), 440px over one screen (1024px): every section after the hero is one screen or two, 2px either way; a pinned scene is (hold + 1) screens tall, so write data-big-scene-opts='{"hold": 1}' (two screens) and keep --h on the section (SR-2)  [768-rhythm-01-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#work  "Past performance, by entity Led by found"
+       the section is 1193px tall (1.2 screens), 169px over one screen (1024px): every section after the hero is one screen or two, 2px either way (SR-2)  [768-rhythm-02-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#contracting  "Contract details for your file SAM statu"
+       the section is 1066px tall (1 screens), 42px over one screen (1024px): every section after the hero is one screen or two, 2px either way (SR-2)  [768-rhythm-03-section-height.jpg]
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height  section#work  "Past performance, by entity Led by found"
+       the section starts at 5560px, 440px below the screen grid (5 x 1024px): sections start on whole screens (SR-2)  [768-rhythm-04-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  section#contracting  "Contract details for your file SAM statu"
+       the section starts at 6753px, 415px above the screen grid (7 x 1024px): sections start on whole screens (SR-2)  [768-rhythm-05-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-height  footer#contact  "Get our capability statement for your fi"
+       the section starts at 7820px, 372px above the screen grid (8 x 1024px): sections start on whole screens (SR-2)  [768-rhythm-06-section-height.jpg]
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL one-section     h2#contracting-h  "Contract details for your file"
+       the screen at scroll 6144px (stride 6) shows 415px of section 6 and the heading of section 6 whole and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [768-rhythm-07-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section     h2#close-h  "Get our capability statement for your fi"
+       the screen at scroll 7168px (stride 7) shows 372px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)  [768-rhythm-08-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  WARN one-section     section#method  "How a learning path is built, in 4 steps"
+       the screen at scroll 5120px (stride 5) shows 368px of section 4 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (it is in a scroll scene: told as a WARN) (SR-4)  [768-rhythm-09-one-section.jpg]
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+
+390x844  12 screens  9 FAIL  19 WARN
+  FAIL nav             header.nav
+       the nav has no bar, and its pieces sit past the content's edges (50-437px against 24-366px)  [390-01-nav.jpg]
+       fix: make the nav one bar from the content's left edge to its right edge, with every link and action inside it
+  FAIL nav             header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "Request a capability statement"
+       "Request a capability statement" sits outside the nav bar header.nav (0-402px)  [390-05-nav.jpg]
+       fix: make the nav one bar from the content's left edge to its right edge, with every link and action inside it
+  FAIL off-viewport    footer#contact > div.wrap > div.closing__cta.close--type > a.btn.btn--primary  "Request a capability statement"
+       runs 10px off the right side of the screen  [390-17-off-viewport.jpg]
+       fix: keep it inside the screen at this width: let it shrink, wrap or stack
+  FAIL off-viewport    (the page)
+       the page is 402px wide on a 390px screen and scrolls sideways
+       fix: keep it inside the screen at this width: let it shrink, wrap or stack
+  FAIL cut-text        header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "Request a capability statement"
+       cut 16px by the right edge of the screen (and 1 more like it: "Up to $20M a week")  [390-02-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL cut-text        div.d-rows > div.d-row:nth-of-type(2) > div > b  "Finance officer onboarding"
+       cut 10px at the bottom by the overflow of section.hero.hero--collage > div.wrap > div.hero-text.grid > div.hero__art.span-6  [390-03-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL cut-text        div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) > span.dg-cap > span.dg-cap__l  "Request"
+       runs past the edge of its box div.panel > div.dg > div.dg-nodes > div.dg-node.dg-node--tile:nth-of-type(1) (and 3 more like it: "Reply", "Routed", "Logged")  [390-07-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL contrast        div.d-rows > div.d-row:nth-of-type(6) > div > small  "4 lessons · final assessment"
+       body text over a effect reads at 3.8:1 at its worst tenth (needs 4.5:1) (and 2 more like it: "Request", "Logged")  [390-06-contrast.jpg]
+       fix: put the text on a calm part of the picture, or on a solid panel
+  FAIL text-contrast   article#svc-ai > p  "A request comes in, AI sorts it and draf"
+       body text in #356a72 on #f7f9f8 reads 5.75:1 (needs 7:1); 4 like it, like "Line-of-business apps,", "Dashboards for complet", "CRM, financial systems"  [390-08-text-contrast.jpg]
+       fix: body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels
+  WARN cut-text        div.d-rows > div.d-row:nth-of-type(1) > div > b  "Federal records compliance"
+       shortened with an ellipsis  [390-04-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cut-text        div.app__pane.app__pane--open > div.ui.ui-doc > article.ui-doc__page > div.ui-doc__text:nth-of-type(5)  "Files tied to an open audit, a records r"
+       cut 3px at the bottom by the overflow of section#lms > div.wrap > div.ui.app > div.app__pane.app__pane--open: a fragment run out through its panel's edge  [390-09-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cut-text        div.ui.ui-panel > ul.ui-checks__list > li.ui-check:nth-of-type(3) > span.ui-check__label  "Load test with 2,000 users"
+       cut 9px at the bottom by the overflow of article#svc-software > div.panel: a fragment run out through its panel's edge  [390-10-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN no-visual       section#work  "Past performance, by entity"
+       pictures, effects and mocks cover 22% of this section; a feature section needs a visual (about 25% or more)  [390-15-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN cta             section#services  "Four kinds of work we take on. Support i"
+       a section over 1.5 screens long with no link or button in it  [390-11-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#method  "How a learning path is built, in 4 steps"
+       a section over 1.5 screens long with no link or button in it  [390-14-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#work  "Past performance, by entity"
+       a section over 1.5 screens long with no link or button in it  [390-16-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN text-contrast   li.ui-note:nth-of-type(3) > span.ui-note__text > span.ui-note__title > time  "9m"
+       2 lines of text in drawn mocks read under 4.5:1 (2 colour pairs), the worst "9m" in #5c8e96 on #f7f9f8 at 3.45:1  [390-12-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN fade-cut        figure.mo-pc__visual.mo-pc__visual--lit > div.d-card > div.d-card__row > h5  "Learner profile"
+       a line of div.d-card fades out under its edge ("Learner profile"): drawn at a fraction of #16181a on #ffffff, half-erased  [390-13-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN section-tile    main#top > section.hero.hero--collage  "Custom software, AI and LMS for public a"
+       the first section is 844px tall (0.97 screens at 390x844), shorter than the screen: the first screen shows 788px of it and only 26px of the next section's ground ("Our LMS, leased under your age"), none of its content  [390-18-section-tile.jpg]
+       fix: make the hero exactly one screen (height: 100svh) with its content between the nav and 24px above the fold
+  WARN section-tile    section#lms  "Our LMS, leased under your agency's name"
+       the section is 844px tall (0.97 screens at 390x844), shorter than the screen: its tile (the screen from its top) shows 788px of it and only 26px of the next section's ground ("Four kinds of work we take on."), none of its content  [390-19-section-tile.jpg]
+       fix: set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb
+  WARN hero-screen     body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  WARN section-height  body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  WARN section-air     body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  WARN one-section     body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  WARN one-heading     body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  WARN container-edges body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  WARN row-lines       body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  WARN split-pair      body
+       not measured at 390px: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+       fix: make the page load and lay out at this width (the probe error says what stopped it), then run the check again
+  (probe error) rhythm: window.innerHeight is 870, one screen is exactly 844px at 390x844 (900 at 1440x900, 844 at 390x844)
+
+first screen at 1280, 1152, 896  0 FAIL  0 WARN
+
+the page at 320x640, walked for what runs past the screen's edge  4 FAIL
+  FAIL off-viewport    [320] header.nav > div.wrap.nav__bar  "Skip to content Todd's Test Prep Request"
+       at 320px wide it runs 56px past the screen's right edge (the page is 400px wide and scrolls sideways)  [narrow-320-01-off-viewport.jpg]
+       fix: keep it inside the screen at this width: let it shrink, wrap or stack
+  FAIL off-viewport    [320] div.wrap > div.hero-text.grid > div.hero__text.span-5  "Custom software, AI and LMS for public a"
+       at 320px wide it runs 4px past the screen's right edge (the page is 400px wide and scrolls sideways)  [narrow-320-02-off-viewport.jpg]
+       fix: keep it inside the screen at this width: let it shrink, wrap or stack
+  FAIL off-viewport    [320] footer#contact > div.wrap > div.closing__cta.close--type  "Get our capability statement for your fi"
+       at 320px wide it runs 80px past the screen's right edge (the page is 400px wide and scrolls sideways)  [narrow-320-03-off-viewport.jpg]
+       fix: keep it inside the screen at this width: let it shrink, wrap or stack
+  FAIL off-viewport    [320] footer#contact > div.wrap > div.closing__links  "Todd's Test Prep Software, AI and LMS fo"
+       at 320px wide it runs 80px past the screen's right edge (the page is 400px wide and scrolls sideways)
+       fix: keep it inside the screen at this width: let it shrink, wrap or stack
+
+checks
+  PASS assets                 PASS shader-lint            PASS gl-fallback            
+  PASS empty-visual           PASS hero-fill              PASS flush                  
+  PASS placeholder            PASS sample-label           PASS caption                
+  PASS credit-wall            FAIL nav                    PASS nav-covers             
+  PASS spill                  FAIL off-viewport           PASS fold-card              
+  PASS hover-spill            PASS overlap-text           PASS collide                
+  PASS tap-size               PASS row-gap                FAIL cut-text               
+  PASS fold-cut               PASS marquee                WARN scroll-linked          
+  WARN scroll-reveal          PASS pinned                 PASS loop-pause             
+  PASS reduced-motion         FAIL hidden-content         PASS webgl                  
+  FAIL no-visual              PASS text-only              PASS card-visual            
+  PASS hidden-visual          PASS card-family            PASS card-layout            
+  PASS nesting                PASS effect-repeat          PASS ui-fit                 
+  PASS ui-centre              PASS dark-ground            PASS button-styles          
+  PASS button-shape           PASS same-action            PASS button-picture         
+  WARN cta                    PASS pricing-tiers          PASS copy-headline          
+  PASS copy-fact              FAIL copy-headings          PASS copy-buttons           
+  PASS copy-actions           PASS heading-scale          PASS stagger                
+  PASS top-stagger            FAIL off-grid               WARN col-edge               
+  PASS right-edge             PASS centre-axis            PASS tilt                   
+  FAIL contrast               FAIL text-contrast          PASS body-size              
+  PASS busy-ground            FAIL section-gaps           PASS proximity              
+  FAIL hole                   PASS links                  PASS forms                  
+  PASS photo-upscale          PASS photo-set              PASS photo-credit           
+  PASS nav-family             WARN nav-labels             PASS link-styles            
+  PASS heading-align          PASS label-centre           PASS fake-button            
+  PASS stranded-action        PASS orphan                 PASS unit-break             
+  PASS tab-wrap               PASS effects-fit            WARN fade-cut               
+  PASS photo-weight           WARN copy-length            WARN nav-current            
+  PASS progress-bar           PASS photo-repeat           PASS button-contrast        
+  PASS photo-print            PASS grounds                PASS split-align            
+  PASS fact-agree             PASS fold-action            PASS action-count           
+  PASS one-screen             PASS hover                  PASS hover-move             
+  PASS product-shown          PASS same-object            PASS font-load              
+  PASS visual-caption         PASS visual-empty           PASS effect-kind            
+  PASS hero-enter             PASS moment-none            PASS street-number          
+  PASS postcode               PASS coordinates            PASS company-number         
+  PASS phone-number           WARN hero-screen            FAIL section-height         
+  WARN section-air            FAIL one-section            WARN one-heading            
+  WARN container-edges        WARN row-lines              FAIL split-pair             
+  PASS motion-layer           PASS count-text             PASS loop-cycle             
+  WARN section-tile           WARN empty-area             PASS a11y-name              
+  PASS img-alt                PASS field-label            PASS heading-order          
+  PASS tabindex               PASS focus-ring             PASS focus-visible          
+  PASS focus-hidden           PASS skip-link              PASS menu-toggle            
+  PASS lang                   PASS page-meta              PASS share-meta             
+  WARN action-repeat          PASS map-link               PASS open-now               
+  PASS assumed                PASS run-on                 PASS form-fields            
+  PASS form-send              
+
+total  52 FAIL  64 WARN  (crops and report.json in c:\inetpub\TTP\.taste-skill\consistency)

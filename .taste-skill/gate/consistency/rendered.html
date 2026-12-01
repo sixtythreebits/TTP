@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="arrow" data-motion="" class="m-enter mo-js m-enter-done mo-safe" data-tone="light" data-moments-ready="1" data-ready="1"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Todd's Test Prep: software, AI and eLearning for education and business</title>
+<meta name="description" content="Custom software, AI automation, LMS and eLearning built by Todd's Test Prep. 25 years of work, 5,000+ learners on one platform and a U.S. patent application.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Todd's Test Prep: software, AI and eLearning for education and business">
+<meta property="og:description" content="Custom software, AI automation, LMS and eLearning, from a team with 25 years of work behind it.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f1f3d">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&amp;family=JetBrains+Mono:wght@400..500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f5f8fc; --p-surface: #e8eef7; --p-ink: #0f1f3d; --p-muted: #4a5b78;
+  --p-accent: #1d5fd1; --p-accent-ink: #f5f8fc; --p-action: #1d5fd1; --p-action-ink: #f5f8fc;
+  --p-inv-bg: #0f1f3d; --p-inv-surface: #1c2c49; --p-inv-ink: #f5f8fc; --p-inv-muted: #b9c3d3;
+  --p-inv-accent: #f5f8fc; --p-inv-accent-ink: #0f1f3d; --p-inv-action: #f5f8fc; --p-inv-action-ink: #0f1f3d;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 600;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.035em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/letters-assemble/moment.js">
+<style>
+  /* eyebrow labels: spaced mono capitals, as in the brief's mockup */
+  .eyebrow { font: 500 12px/1.4 var(--font-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--accent); }
+  .ground-inverse .eyebrow { color: var(--p-inv-muted); }
+
+  /* hero on the navy ground: text left, the desk photograph right, the four figures under the text */
+  .hero.ground-inverse { background: radial-gradient(80% 90% at 85% 10%, #1f3a6b 0%, transparent 60%), var(--bg); }
+  .hero__facts.v2-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); margin-top: var(--s-8); padding-top: var(--s-6); border-top: 1px solid var(--line); }
+  .hero--split h1 { font-size: clamp(34px, 3.7vw, 54px); max-width: 18ch; }
+  .v2-stats > div { grid-column: auto / span 1; display: grid; gap: var(--s-1); align-content: start; }
+  .v2-stats dt { order: 2; font-size: var(--t-small); color: var(--muted); line-height: 1.35; }
+  .v2-stats dd { order: 1; margin: 0; font: 600 clamp(24px, 2.4vw, 32px)/1.1 var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  @media (max-width: 639px) { .hero__facts.v2-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+  /* patent: text beside a drawn application sheet */
+  .patent-ic { width: 64px; height: 64px; display: grid; place-items: center; border-radius: var(--r-md); background: var(--surface); color: var(--accent); }
+  .sheet { position: relative; height: 100%; min-height: 360px; display: flex; align-items: center; justify-content: center; padding: var(--s-7); background: var(--surface); border-radius: var(--r-lg); overflow: hidden; }
+  .sheet__page { width: min(100%, 420px); background: #fff; border-radius: 6px; padding: 28px 28px 32px; box-shadow: 0 0 0 1px rgb(15 31 61 / .06), 0 24px 50px -28px rgb(15 31 61 / .45); color: #0f1f3d; }
+  .sheet__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font: 500 11px/1.4 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: #4a5b78; }
+  .sheet__no { font: 500 15px/1.3 var(--font-mono); margin-top: 10px; letter-spacing: 0; color: #0f1f3d; }
+  .sheet__title { font: 500 14px/1.45 var(--font-text); margin-top: 6px; color: #0f1f3d; }
+  .sheet__flow { margin-top: 20px; }
+  .sheet__flow svg { width: 100%; height: auto; display: block; }
+  .sheet__flow rect { fill: #f5f8fc; stroke: #1d5fd1; stroke-width: 1.2; }
+  .sheet__flow text { font: 500 10px/1 var(--font-text); fill: #0f1f3d; }
+  .sheet__flow path { stroke: #4a5b78; stroke-width: 1.2; fill: none; }
+
+  /* capabilities: seven columns divided by hairlines */
+  .caps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); margin-top: var(--s-8); }
+  .cap { display: grid; align-content: start; gap: var(--s-3); padding: 0 var(--s-4); border-left: 1px solid var(--line); }
+  .cap:first-child { border-left: 0; padding-left: 0; }
+  .cap .ic { color: var(--accent); }
+  .cap h3 { font: 500 var(--t-body)/1.3 var(--font-text); letter-spacing: -0.005em; }
+  .cap p { font-size: var(--t-small); color: var(--muted); line-height: 1.5; }
+  @media (max-width: 1279px) { .caps { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: var(--s-6); } .cap:nth-child(4n+1) { border-left: 0; padding-left: 0; } }
+  @media (max-width: 767px) { .caps { grid-template-columns: minmax(0, 1fr); row-gap: var(--s-5); } .cap { border-left: 0; padding: 0; grid-template-columns: 32px minmax(0, 1fr); column-gap: var(--s-4); } .cap > :not(svg) { grid-column: 2; } .cap > svg { grid-row: 1 / span 2; } }
+
+  /* portfolio: six cards, picture on top */
+  .work-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); }
+  .work-grid > li { display: flex; min-width: 0; }
+  .work { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--card, #fff); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; color: var(--ink); text-decoration: none; }
+  .work__pic { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface); }
+  .work__pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .work__body { display: grid; gap: var(--s-3); padding: var(--s-5); flex: 1; align-content: start; }
+  .work__body h3 { font: 600 var(--t-card)/1.25 var(--font-text); letter-spacing: -0.01em; }
+  .work__body p { font-size: var(--t-small); color: var(--ink); line-height: 1.55; }
+  .work__tag { justify-self: start; font: 500 11px/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: var(--surface); padding: 7px 9px; border-radius: 4px; }
+  @media (max-width: 1023px) { .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 639px) { .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); } .work__body { padding: var(--s-3); gap: var(--s-2); } .work__body p { display: none; } .work__body h3 { font-size: var(--t-body); } .work__tag { font-size: 9px; letter-spacing: .04em; padding: 5px 6px; } .work__ui .mini { transform: scale(.7); } }
+  @media (max-width: 639px) { .hero__facts.v2-stats { display: none; } }
+  /* drawn panels for the work with no photograph: a small product card on a blue ground */
+  .work__ui { position: absolute; inset: 0; display: grid; place-items: center; padding: 18px; background: linear-gradient(160deg, #dfe8f6, #c9d8ef); }
+  .work__ui--dark { background: linear-gradient(160deg, #1c2c49, #0f1f3d); }
+  .mini { width: min(100%, 260px); background: #fff; border-radius: 8px; padding: 12px 14px; box-shadow: 0 16px 30px -18px rgb(15 31 61 / .5); font: 400 12px/1.35 var(--font-text); color: #0f1f3d; }
+  .mini__row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 5px 0; border-top: 1px solid #e8eef7; color: #4a5b78; }
+  .mini__row:first-of-type { border-top: 0; }
+  .mini__row b { color: #0f1f3d; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mini__head { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 4px; }
+  .mini__chip { font: 500 10px/1 var(--font-mono); color: #1d5fd1; background: #e8eef7; padding: 4px 6px; border-radius: 3px; }
+  .mini__player { aspect-ratio: 16 / 8; border-radius: 5px; background: #0f1f3d; display: grid; place-items: center; margin-bottom: 8px; }
+  .mini__player i { width: 0; height: 0; border-left: 14px solid #f5f8fc; border-top: 9px solid transparent; border-bottom: 9px solid transparent; margin-left: 4px; }
+  .mini__bar { height: 4px; border-radius: 2px; background: #e8eef7; margin-top: 6px; }
+  .mini__bar > i { display: block; height: 100%; width: var(--v); border-radius: inherit; background: #1d5fd1; }
+
+  /* the statement before the close */
+  #promise .mo-la__sub { color: var(--ink); }
+
+  .close-v2 .section-head--split > div { gap: var(--s-3); }
+  .ids-line { font: 400 var(--t-small)/1.5 var(--font-mono); color: var(--muted); }
+</style>
+<link rel="stylesheet" href="http://127.0.0.1:5200/assets/moments/letters-assemble/moment.css"></head>
+<body>
+<!-- type: software (site-kind software): custom software, AI automation, LMS and eLearning for schools, agencies and businesses
+     deal: hero split on the inverse ground, nav plain, close photo, footer dark, buttons arrow, mark stack,
+           palette navy and royal blue from the client's own mockup (start.mjs brand), pairing schibsted, radius soft
+     moments: letters-assemble in #promise
+     stand-in photographs (live search, Wikimedia Commons): f61682752 desk, f196893577 keyboard, f162717748 oak savanna,
+           f7975263 autumn campus, f95197986 mountain: replace with the client's own -->
+
+<header class="nav" data-m-nav="1">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Todd's Test Prep</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#portfolio">Portfolio</a></div>
+      <div class="nav__item"><a class="nav__link" href="#capabilities">Capabilities</a></div>
+      <div class="nav__item"><a class="nav__link" href="#patent">About</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Government</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:hello@toddstestprep.example?subject=Project%20enquiry">Start a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"></path><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"></path></svg></a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split ground-inverse is-still is-entered" data-enter="" aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-6">
+        <p class="eyebrow">Software · Learning · AI</p>
+        <h1 id="hero-h">Software, AI and eLearning for education and business</h1>
+        <p class="hero__lead">We build custom applications, AI automation and learning platforms, and run them for the people who use them every day. Twenty-five years of it, under one founder.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#portfolio">See our work<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"></path><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"></path></svg></a><a class="btn btn--secondary" href="#patent">Read about us</a></div>
+        <dl class="hero__facts v2-stats">
+          <div><dt>Years of experience</dt><dd>25+</dd></div>
+          <div><dt>Active learners on one platform</dt><dd>5,000+</dd></div>
+          <div><dt>Payments run each week</dt><dd>$20M</dd></div>
+          <div><dt>U.S. patent application</dt><dd>1</dd></div>
+        </dl>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <picture><source media="(max-width: 639px)" srcset="assets/img/photo-f61682752-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f61682752.webp" srcset="assets/img/photo-f61682752-500.webp 500w, assets/img/photo-f61682752-960.webp 960w, assets/img/photo-f61682752-1280.webp 1280w, assets/img/photo-f61682752.webp 1920w" sizes="(max-width: 1023px) 100vw, 1100px" width="1920" height="1272" alt="A laptop, keyboard and coffee mug on a wooden desk" style="--ly-pos: 30% 50%" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="stand-in"></picture>
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live">Product Prep</span><span>By 2020</span></div>
+          <div class="ly-float__title">3,548 certifications issued</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="patent" style="--h: 1" aria-labelledby="patent-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <h2 id="patent-h">A U.S. patent application for interactive lessons</h2>
+          <span class="patent-ic"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5c1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5c.7.7 1.3 1.5 1.5 2.5m0 4h6m-5 4h4"></path></svg></span>
+          <p>Founder Todd Rothman is the named inventor on U.S. Patent Application US20050165804A1, a system and process for generating interactive learning packages.</p>
+          <p>It describes how a computer builds an academic lesson a student works through, the idea every course platform we have built since goes back to.</p>
+          <p><a class="link" href="https://patents.google.com/patent/US20050165804A1/en" rel="noopener">Read the application</a></p>
+        </div>
+        <div class="span-6 start-7">
+          <div class="sheet" role="img" aria-label="The patent application's cover page, with a flow from a subject chosen to a lesson built, quizzed and packaged">
+            <div class="sheet__page" aria-hidden="true">
+              <div class="sheet__head"><span>United States patent application</span><span>2005</span></div>
+              <div class="sheet__no">US 2005/0165804 A1</div>
+              <div class="sheet__title">System and process for generating interactive learning packages</div>
+              <div class="sheet__flow">
+                <svg viewBox="0 0 360 170">
+                  <rect x="4" y="8" width="104" height="34" rx="4"></rect><text x="56" y="29" text-anchor="middle">Subject chosen</text>
+                  <rect x="128" y="8" width="104" height="34" rx="4"></rect><text x="180" y="29" text-anchor="middle">Content pulled</text>
+                  <rect x="252" y="8" width="104" height="34" rx="4"></rect><text x="304" y="29" text-anchor="middle">Lesson built</text>
+                  <rect x="128" y="96" width="104" height="34" rx="4"></rect><text x="180" y="117" text-anchor="middle">Quiz added</text>
+                  <rect x="252" y="96" width="104" height="34" rx="4"></rect><text x="304" y="117" text-anchor="middle">Package issued</text>
+                  <rect x="4" y="96" width="104" height="34" rx="4"></rect><text x="56" y="117" text-anchor="middle">Student works</text>
+                  <path d="M108 25h20M232 25h20M304 42v54M252 113h-20M128 113h-20"></path>
+                  <path d="M56 130v24h248v-24" stroke-dasharray="3 3"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="capabilities" style="--h: 1" aria-labelledby="cap-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cap-h">Seven kinds of software we build and run</h2>
+        <p>One team from the database to the screen, so nothing is handed between vendors halfway.</p>
+      </div>
+      <ul class="caps">
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg><h3>Learning management systems</h3><p>Our own LMS, leased under your name or changed to fit.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path><circle cx="12" cy="12" r="3"></circle></svg><h3>Custom business software</h3><p>Line-of-business apps, CRM and payment systems.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18V5m3 8a4.17 4.17 0 0 1-3-4a4.17 4.17 0 0 1-3 4m8.598-6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"></path><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"></path><path d="M18 18a4 4 0 0 0 2-7.464"></path><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"></path><path d="M6 18a4 4 0 0 1-2-7.464"></path><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"></path></svg><h3>AI request triage</h3><p>Requests sorted and drafted, a person approves.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"></rect><path d="M8 21h8m-4-4v4"></path></svg><h3>eLearning courses</h3><p>Courses, assessments and certificates, video first.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16m-3-4V9m-5 8V5M8 17v-3"></path></svg><h3>Reporting dashboards</h3><p>Completions, overdue training and payment runs.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"></path></svg><h3>Cloud migrations</h3><p>Older systems moved to the cloud, data intact.</p></li>
+        <li class="cap"><svg class="ic ic-svg ic-32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg><h3>Screen and UX redesigns</h3><p>Screens redrawn around how staff really work.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio" style="--h: 2; --hm: 1" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div><h2 id="work-h">Client projects in banking, training and education</h2><p>Six platforms, each one led by founder Todd Rothman.</p></div>
+      </div>
+      <ul class="work-grid">
+        <li><article class="work">
+          <div class="work__pic"><div class="work__ui" role="img" aria-label="A weekly lender run: loans split across 14 lenders, compliance checks passed">
+            <div class="mini" aria-hidden="true"><div class="mini__head"><span>Weekly lender run</span><span class="mini__chip">Done</span></div><div class="mini__row"><span>Loan rules applied</span><b>All</b></div><div class="mini__row"><span>Lenders paid</span><b>14</b></div><div class="mini__row"><span>Compliance checks</span><b>Passed</b></div></div>
+          </div></div>
+          <div class="work__body"><span class="work__tag">Finance · Automotive</span><h3>Eagle Pay CRM</h3><p>Banking software for auto loans, with payment rules automated to federal compliance. It handles up to $20M a week.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic"><img src="assets/img/photo-f162717748-500.webp" width="500" height="376" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="Old oak trees along a grass path in autumn" loading="eager" decoding="async" data-source="stand-in" data-subject="stand-in"></div>
+          <div class="work__body"><span class="work__tag">Education · AI</span><h3>Tamarind Learning</h3><p>Enterprise eLearning and its course builder, StewardAI. Todd led the platform's architecture as CTO.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic"><img src="assets/img/photo-f196893577-960.webp" srcset="assets/img/photo-f196893577-500.webp 500w, assets/img/photo-f196893577-960.webp 960w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="960" height="640" alt="A hand typing on a laptop keyboard" loading="eager" decoding="async" data-source="stand-in" data-subject="stand-in"></div>
+          <div class="work__body"><span class="work__tag">Training · Compliance</span><h3>Product Prep</h3><p>AI learning platform for automotive training: 5,000+ active users and 3,548 certifications by 2020.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic"><div class="work__ui work__ui--dark" role="img" aria-label="A course player paused at lesson 12 of Organic Chemistry I">
+            <div class="mini" aria-hidden="true"><div class="mini__player"><i></i></div><div class="mini__head"><span>Organic Chemistry I</span><span class="mini__chip">Lesson 12</span></div><div class="mini__bar" style="--v:46%"><i></i></div></div>
+          </div></div>
+          <div class="work__body"><span class="work__tag">Online learning</span><h3>Streaming Tutors</h3><p>On-demand courses with more than 80 hours each for Organic Chemistry I and II.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic"><div class="work__ui" role="img" aria-label="A GMAT practice report: score 680, with verbal and quant progress">
+            <div class="mini" aria-hidden="true"><div class="mini__head"><span>GMAT practice test 4</span><span class="mini__chip">680</span></div><div class="mini__row"><span>Verbal</span><b>82%</b></div><div class="mini__bar" style="--v:82%"><i></i></div><div class="mini__row"><span>Quant</span><b>71%</b></div><div class="mini__bar" style="--v:71%"><i></i></div></div>
+          </div></div>
+          <div class="work__body"><span class="work__tag">Test prep</span><h3>wyzPREP</h3><p>Online GMAT platform with live classes, practice tools, score reports and one-to-one coaching.</p></div>
+        </article></li>
+        <li><article class="work">
+          <div class="work__pic"><img src="assets/img/photo-f7975263-960.webp" srcset="assets/img/photo-f7975263-500.webp 500w, assets/img/photo-f7975263-960.webp 960w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="960" height="722" alt="A campus road lined with yellow autumn trees" loading="eager" decoding="async" data-source="stand-in" data-subject="stand-in"></div>
+          <div class="work__body"><span class="work__tag">Higher education</span><h3>Stony Brook tutoring</h3><p>Courses and teaching for the university's pre-med tutoring center in the sciences, in person and online.</p></div>
+        </article></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section mo-la is-live" id="promise" data-moment="letters-assemble" aria-labelledby="promise-h" data-moment-mounted="1">
+    <div class="wrap">
+      <h2 class="mo-la__type" id="promise-h" aria-label="Built for every learner"><span class="mo-w" aria-hidden="true"><span class="mo-c"><span class="mo-i" style="">B</span></span><span class="mo-c"><span class="mo-i" style="">u</span></span><span class="mo-c"><span class="mo-i" style="">i</span></span><span class="mo-c"><span class="mo-i" style="">l</span></span><span class="mo-c"><span class="mo-i" style="">t</span></span></span> <span class="mo-w" aria-hidden="true"><span class="mo-c"><span class="mo-i" style="">f</span></span><span class="mo-c"><span class="mo-i" style="">o</span></span><span class="mo-c"><span class="mo-i" style="">r</span></span></span> <span class="mo-w" aria-hidden="true"><span class="mo-c"><span class="mo-i" style="">e</span></span><span class="mo-c"><span class="mo-i" style="">v</span></span><span class="mo-c"><span class="mo-i" style="">e</span></span><span class="mo-c"><span class="mo-i" style="">r</span></span><span class="mo-c"><span class="mo-i" style="">y</span></span></span> <span class="mo-w" aria-hidden="true"><span class="mo-c"><span class="mo-i" style="">l</span></span><span class="mo-c"><span class="mo-i" style="">e</span></span><span class="mo-c"><span class="mo-i" style="">a</span></span><span class="mo-c"><span class="mo-i" style="">r</span></span><span class="mo-c"><span class="mo-i" style="">n</span></span><span class="mo-c"><span class="mo-i" style="">e</span></span><span class="mo-c"><span class="mo-i" style="">r</span></span></span></h2>
+      <p class="mo-la__sub">We call software done when the person using it learns faster or finishes sooner, and not before.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse close-v2" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Let's build what's next</p>
+          <h2 id="close-h">Tell us about your project</h2>
+          <p>Send a few lines on what you need built. Todd answers himself, within 24 hours.</p>
+        </div>
+        <a class="btn btn--primary btn--xl" href="mailto:hello@toddstestprep.example?subject=Project%20enquiry">Email Todd<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"></path><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"></path></svg></a>
+      </div>
+      <div class="close__media">
+        <img src="assets/img/photo-f95197986.webp" srcset="assets/img/photo-f95197986-500.webp 500w, assets/img/photo-f95197986-960.webp 960w, assets/img/photo-f95197986.webp 1280w" sizes="(max-width: 639px) 1300px, 100vw" width="1280" height="810" alt="A snowy peak lit gold at dawn above dark pine forest" style="--pos: 50% 40%" loading="eager" decoding="async" data-source="stand-in" data-subject="stand-in">
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Todd's Test Prep</a>
+          <p class="footer__lede">Technology for a brighter tomorrow.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#portfolio">Portfolio</a></li><li><a href="#capabilities">Capabilities</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>About</h3><ul><li><a href="#patent">Patent application</a></li><li><a href="index.html">Agency site</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>Government</h3><p class="ids-line">SAM active · UEI DHGZG1Z9CH55 · CAGE 21KF0</p></div>
+      </div>
+      <div class="footer__legal">
+        <span>© 2026 Todd's Test Prep, LLC</span>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions" data-bar="hidden" inert="">
+  <a class="btn btn--primary" href="mailto:hello@toddstestprep.example?subject=Project%20enquiry">Email Todd</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/moments/moments.js"></script>
+
+
+</body></html>

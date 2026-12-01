@@ -1,0 +1,25 @@
+{
+ "palettes": [
+  "teal-on-paper"
+ ],
+ "types": [
+  "schibsted"
+ ],
+ "dealt": [
+  "schibsted",
+  "chivo",
+  "hanken"
+ ],
+ "moments": [
+  {
+   "id": "pinned-chapters",
+   "at": "2026-11-16T11:40:44.153Z",
+   "seed": "4fd981db"
+  },
+  {
+   "id": "letters-assemble",
+   "at": "2026-11-16T13:48:19.685Z",
+   "seed": "037ddea0"
+  }
+ ]
+}

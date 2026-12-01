@@ -1,0 +1,17 @@
+[
+  {
+    "check": "no-visual",
+    "target": "section#capabilities",
+    "reason": "The client's mockup sets this section as a row of seven line icons with short labels, no picture; the icons are its visual."
+  },
+  {
+    "check": "sparse",
+    "target": "#promise",
+    "reason": "The dealt letters-assemble moment is one large statement and its line by design; on a phone it stands still in a smaller size."
+  },
+  {
+    "check": "copy-headings",
+    "target": "ul.caps",
+    "reason": "The seven capability h3s each name a service the client sells (LMS, triage, dashboards, migrations), as the client's mockup lists them."
+  }
+]

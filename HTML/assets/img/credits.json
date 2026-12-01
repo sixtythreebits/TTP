@@ -1,0 +1,79 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f61682752.webp",
+   "files": [
+    "photo-f61682752-500.webp",
+    "photo-f61682752-960.webp",
+    "photo-f61682752-1280.webp",
+    "photo-f61682752.webp",
+    "photo-f61682752-780x975.webp"
+   ],
+   "id": "f61682752",
+   "alt": "Laptop and a mug (Unsplash)",
+   "by": "Ryan Riggins ryan_riggins",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Laptop_and_a_mug_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f162717748-500.webp",
+   "files": [
+    "photo-f162717748-500.webp"
+   ],
+   "id": "f162717748",
+   "alt": "Oak savanna (53625669035)",
+   "by": "U.S. Fish and Wildlife Service - Midwest Region",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Oak_savanna_(53625669035).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f7975263-960.webp",
+   "files": [
+    "photo-f7975263-500.webp",
+    "photo-f7975263-960.webp"
+   ],
+   "id": "f7975263",
+   "alt": "Autumn on CSU campus, Ft Collins",
+   "by": "Tim Hurst",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Autumn_on_CSU_campus,_Ft_Collins.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f196893577.webp",
+   "files": [
+    "photo-f196893577-500.webp",
+    "photo-f196893577-960.webp",
+    "photo-f196893577.webp"
+   ],
+   "id": "f196893577",
+   "alt": "A hand is pressing keys on a laptop keyboard",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_hand_is_pressing_keys_on_a_laptop_keyboard.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f95197986.webp",
+   "files": [
+    "photo-f95197986-500.webp",
+    "photo-f95197986-960.webp",
+    "photo-f95197986.webp"
+   ],
+   "id": "f95197986",
+   "alt": "Amphitheater Mountain",
+   "by": "NPS/Jim Peaco",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:File-Amphitheater_Mountain;-Jim_Peaco;-December_2013;-Catalog_19230d;-Original_IMG_9735_(1917c485-f401-488e-a3ab-cf774723ecb8).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

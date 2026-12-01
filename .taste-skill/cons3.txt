@@ -1,0 +1,150 @@
+consistency  c:\inetpub\TTP\index.html
+--quick: not checked: scroll-linked (stepping), scroll-reveal (the reveal walk; IntersectionObserver reveals are read), hover-spill, hidden-visual, loop-pause, forms, reduced-motion, the dead-IntersectionObserver walk (hidden content is read with scripts off and under reduced motion), hover-move. Still told: IntersectionObserver reveals (scroll-reveal), held sections (pinned) and CSS scroll timelines (scroll-linked); faults inside held or [data-big-scene] sections are WARNs
+
+1440x900  11 screens, 1 held section  0 FAIL  19 WARN
+  WARN cut-text        div.d-rows > div.d-row:nth-of-type(1) > div > b  "Federal records compliance"
+       shortened with an ellipsis (and 2 more like it: "Finance officer onboardi", "Supervisor certification")  [1440-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN scroll-reveal   section#method  "How a learning path is built, in 4 steps"
+       starts "border-left-color" (0.3 s) the moment it is scrolled into view (an IntersectionObserver) on li.mo-pc__step:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [1440-12-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN pinned          section#method > div.wrap.mo-pc__grid  "How a learning path is built, in 4 steps"
+       held on screen for 1 screen of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)  [1440-16-pinned.jpg]
+       fix: let the section scroll with the page
+  WARN cta             section#services  "Four kinds of work we take on. Support i"
+       a section over 1.5 screens long with no link or button in it  [1440-08-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#method  "How a learning path is built, in 4 steps"
+       a section over 1.5 screens long with no link or button in it  [1440-13-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN text-contrast   div.at-rise.fit > div.ui.ui-panel > div.ui-chat__input > span.ui-chat__ph  "Write a message"
+       9 lines of text in drawn mocks read under 4.5:1 (3 colour pairs), the worst "Write a message" in #5c8e96 on #f8f8f9 at 3.43:1  [1440-09-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN section-gaps    main#top > section.hero.hero--collage / section#lms
+       180px between these sections, -28% against the median 251px  [1440-05-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#lms / section#services
+       188px between these sections, -25% against the median 251px  [1440-07-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#services / section#method
+       319px between these sections, +27% against the median 251px  [1440-10-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#contracting / footer#contact
+       352px between these sections, +40% against the median 251px  [1440-15-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN nav-labels      header.nav > div.wrap.nav__bar > a.nav__logo  "Todd's Test Prep"
+       "Todd's Test Prep" opens a section headed "Custom software, AI and LMS for public agencies"  [1440-02-nav-labels.jpg]
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link  "Services"
+       "Services" opens a section headed "Four kinds of work we take on. Support is set per "  [1440-03-nav-labels.jpg]
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(2)  "AI automationRequests sorted and routed"
+       "AI automationRequests sorted and routed" opens a section headed "AI triage for service requests"
+       fix: name each nav link after the heading of the section it opens
+  WARN nav-labels      div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link  "Experience"
+       "Experience" opens a section headed "Past performance in software and eLearning"  [1440-04-nav-labels.jpg]
+       fix: name each nav link after the heading of the section it opens
+  WARN fade-cut        ul.ui-notify__list > li.ui-note:nth-of-type(3) > span.ui-note__text > span.ui-note__title  "Customer records synced 9m"
+       2 lines of div.ui.ui-notify fade out under its edge ("Customer records synce", "9m"): drawn at a fraction of #06525c on #fffeff, half-erased  [1440-11-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+  WARN copy-length     section#work  "Past performance in software and eLearni"
+       1 section over 90 words a screen outside the UI mocks ("Past performance in soft" 106); 53 words a screen across the page (421 words in 8 screens): a tech page says it in about 80 or fewer  [1440-14-copy-length.jpg]
+       fix: cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences
+  WARN nav-current     header.nav
+       the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)  [1440-06-nav-current.jpg]
+       fix: mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls
+  WARN action-repeat   header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "request a briefing"
+       "request a briefing" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1440-17-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+  WARN container-edges div.wrap.mo-pc__grid > div.mo-pc__text > ol.mo-pc__steps > li.mo-pc__step:nth-of-type(1)  "Role-based start in the LMS Each learner"
+       4 text blocks start on a left line at x 106, 26px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also "Assessment scoring in the LMS Re", "LMS lessons for each gap Targete", "LMS certificates and reports A p") (it is in a scroll scene: told as a WARN) (SR-6)  [1440-rhythm-01-container-edges.jpg]
+       fix: start the text on the container's left, or on the one split line every split shares
+
+390x844  13 screens  1 FAIL  9 WARN
+  FAIL cut-text        div.d-rows > div.d-row:nth-of-type(2) > div > small  "8 lessons · path by role"
+       cut 8px at the bottom by the overflow of section.hero.hero--collage > div.wrap > div.hero-text.grid > div.hero__art.span-6  [390-01-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cut-text        div.d-rows > div.d-row:nth-of-type(1) > div > b  "Federal records compliance"
+       shortened with an ellipsis (and 1 more like it: "Finance officer onboardi")  [390-02-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cut-text        div.ui-msg.ui-msg--bot > span.ui-msg__col > span.ui-chat__answer > span.ui-chat__w:nth-of-type(7)  "reply"
+       cut 7px at the bottom by the overflow of article#svc-ai > div.panel: a fragment run out through its panel's edge (and 7 more like it: "is", "drafted", "for", "the", ...)  [390-04-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN cut-text        div.ui.ui-panel > ul.ui-checks__list > li.ui-check:nth-of-type(3) > span.ui-check__label  "Load test with 2,000 users"
+       cut 9px at the bottom by the overflow of article#svc-software > div.panel: a fragment run out through its panel's edge  [390-05-cut-text.jpg]
+       fix: give the text room: no overflow clipping a line, no line past its box
+  WARN no-visual       section#work  "Past performance in software and eLearni"
+       pictures, effects and mocks cover 22% of this section; a feature section needs a visual (about 25% or more)  [390-09-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN cta             section#services  "Four kinds of work we take on. Support i"
+       a section over 1.5 screens long with no link or button in it  [390-06-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#method  "How a learning path is built, in 4 steps"
+       a section over 1.5 screens long with no link or button in it  [390-08-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#work  "Past performance in software and eLearni"
+       a section over 1.5 screens long with no link or button in it  [390-10-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN text-contrast   div.at-rise.fit > div.ui.ui-panel > div.ui-chat__input > span.ui-chat__ph  "Write a message"
+       3 lines of text in drawn mocks read under 4.5:1 (2 colour pairs), the worst "Write a message" in #5c8e96 on #f7f9f8 at 3.45:1  [390-07-text-contrast.jpg]
+       fix: lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger
+  WARN section-gaps    main#top > section.hero.hero--collage / section#lms
+       118px between these sections, -43% against the median 206px  [390-03-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+
+first screen at 1280, 1152, 1024, 896, 768  0 FAIL  0 WARN
+
+the page at 320x640, walked for what runs past the screen's edge  0 FAIL
+
+checks
+  PASS assets                 PASS shader-lint            PASS gl-fallback            
+  PASS empty-visual           PASS hero-fill              PASS flush                  
+  PASS placeholder            PASS sample-label           PASS caption                
+  PASS credit-wall            PASS nav                    PASS nav-covers             
+  PASS spill                  PASS off-viewport           PASS fold-card              
+  SKIP hover-spill            PASS overlap-text           PASS collide                
+  PASS tap-size               PASS row-gap                FAIL cut-text               
+  PASS fold-cut               PASS marquee                SKIP scroll-linked          
+  WARN scroll-reveal          WARN pinned                 SKIP loop-pause             
+  SKIP reduced-motion         PASS hidden-content         PASS webgl                  
+  WARN no-visual              PASS text-only              PASS card-visual            
+  SKIP hidden-visual          PASS card-family            PASS card-layout            
+  PASS nesting                PASS effect-repeat          PASS ui-fit                 
+  PASS ui-centre              PASS dark-ground            PASS button-styles          
+  PASS button-shape           PASS same-action            PASS button-picture         
+  WARN cta                    PASS pricing-tiers          PASS copy-headline          
+  PASS copy-fact              PASS copy-headings          PASS copy-buttons           
+  PASS copy-actions           PASS heading-scale          PASS stagger                
+  PASS top-stagger            PASS off-grid               PASS col-edge               
+  PASS right-edge             PASS centre-axis            PASS tilt                   
+  PASS contrast               WARN text-contrast          PASS body-size              
+  PASS busy-ground            WARN section-gaps           PASS proximity              
+  PASS hole                   PASS links                  SKIP forms                  
+  PASS photo-upscale          PASS photo-set              PASS photo-credit           
+  PASS nav-family             WARN nav-labels             PASS link-styles            
+  PASS heading-align          PASS label-centre           PASS fake-button            
+  PASS stranded-action        PASS orphan                 PASS unit-break             
+  PASS tab-wrap               PASS effects-fit            WARN fade-cut               
+  PASS photo-weight           WARN copy-length            WARN nav-current            
+  PASS progress-bar           PASS photo-repeat           PASS button-contrast        
+  PASS photo-print            PASS grounds                PASS split-align            
+  PASS fact-agree             PASS fold-action            PASS action-count           
+  PASS one-screen             SKIP hover                  SKIP hover-move             
+  PASS product-shown          PASS same-object            PASS font-load              
+  PASS visual-caption         PASS visual-empty           PASS effect-kind            
+  PASS hero-enter             PASS moment-none            PASS street-number          
+  PASS postcode               PASS coordinates            PASS company-number         
+  PASS phone-number           PASS hero-screen            PASS section-height         
+  PASS section-air            PASS one-section            PASS one-heading            
+  WARN container-edges        PASS row-lines              PASS split-pair             
+  PASS motion-layer           PASS count-text             PASS loop-cycle             
+  PASS section-tile           PASS empty-area             PASS a11y-name              
+  PASS img-alt                PASS field-label            PASS heading-order          
+  PASS tabindex               PASS focus-ring             PASS focus-visible          
+  PASS focus-hidden           PASS skip-link              PASS menu-toggle            
+  PASS lang                   PASS page-meta              PASS share-meta             
+  WARN action-repeat          PASS map-link               PASS open-now               
+  PASS assumed                PASS run-on                 PASS form-fields            
+  PASS form-send              
+
+total  1 FAIL  28 WARN  (crops and report.json in c:\inetpub\TTP\.taste-skill\consistency)

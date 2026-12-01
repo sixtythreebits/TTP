@@ -1,0 +1,8 @@
+gate: checking index.html (software); this takes a few minutes on a CPU Chrome
+gate: rounds used up; 1 FAIL open
+  FAIL section-gaps     section#method / section#work  [390]
+       350px between these sections, +70% against the median 206px
+       fix: use one gap between sections (all within 25% of each other)
+  25 WARN (not blocking), first: cut-text div.d-rows > div.d-row:nth-of-type(1) > ; scroll-reveal section#method "How a learning path is b; pinned section#method > div.wrap.mo-pc__grid "H; cta section#method "How a learning path is b; text-contrast div.at-rise.fit > div.ui.ui-panel > div.
+Stop fixing: put these open FAILs and the waivers in your report, then finish.
+GATE: OPEN 1 (rounds used up)

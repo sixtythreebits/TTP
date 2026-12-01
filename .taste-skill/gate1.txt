@@ -1,0 +1,17 @@
+gate: checking index.html (software); this takes a few minutes on a CPU Chrome
+gate: 4 FAIL open
+  FAIL cut-text         div.d-rows > div.d-row:nth-of-type(3) > div > b "Grant reporting basics"  [390]
+       cut 5px at the bottom by the overflow of section.hero.hero--collage > div.wrap > div.hero-text.grid > div.hero__art.span-6
+       fix: give the text room: no overflow clipping a line, no line past its box
+  FAIL screen-height    #services section.section.g2 "Four kinds of work we take on. S"  [390]
+       1731px, 2.05 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+       fix: make the section exactly one or two screens (--h: 1 or 2)
+  FAIL screen-height    #method section.section "How a learning path is built, in"  [390]
+       1870px, 2.22 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills
+       fix: make the section exactly one or two screens (--h: 1 or 2)
+  FAIL neighbour        #work section.section "Past performance in software and"  [390]
+       framed, 66px of #contracting section.section "Contract details for government " shows
+       fix: keep the next section's heading and picture out of this screen
+  25 WARN (not blocking), first: cut-text div.d-rows > div.d-row:nth-of-type(1) > ; scroll-reveal section#method "How a learning path is b; pinned section#method > div.wrap.mo-pc__grid "H; cta section#method "How a learning path is b; text-contrast div.at-rise.fit > div.ui.ui-panel > div.
+A FAIL you judge false: add {"check": "<id>", "target": "<its where, enough to name that one finding>", "reason": "<why, 12+ characters>"} to .taste-skill/waivers.json (one finding each, 5 at most, never for kit-edited or checker-gaming); it goes in your report. Never edit the kit's files or hide the page from the checker.
+GATE: FAIL 4 (round 1 of 3)

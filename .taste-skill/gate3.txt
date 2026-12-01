@@ -1,0 +1,4 @@
+gate: checking index.html (software); this takes a few minutes on a CPU Chrome
+gate: no open FAIL
+  23 WARN (not blocking), first: cut-text div.d-rows > div.d-row:nth-of-type(1) > ; scroll-reveal section#method "How a learning path is b; pinned section#method > div.wrap.mo-pc__grid "H; cta section#method "How a learning path is b; text-contrast div.at-rise.fit > div.ui.ui-panel > div.
+GATE: PASS
